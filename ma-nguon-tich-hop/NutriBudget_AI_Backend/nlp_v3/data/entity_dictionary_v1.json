@@ -1,0 +1,2432 @@
+{
+    "food_catalog": {
+        "VPF-000250": {
+            "food_name": "Cháo trai"
+        },
+        "VPF-000237": {
+            "food_name": "Cháo bầu dục"
+        },
+        "VPF-000249": {
+            "food_name": "Cháo tim"
+        },
+        "VPF-000353": {
+            "food_name": "Xôi gà"
+        },
+        "VPF-000004": {
+            "food_name": "Cơm rang thập cẩm"
+        },
+        "VPF-000251": {
+            "food_name": "Cháo vịt"
+        },
+        "VPF-000012": {
+            "food_name": "Cơm suất văn phòng (Thịt ba chỉ, đậu phụ)"
+        },
+        "VPF-000238": {
+            "food_name": "Cháo chim câu"
+        },
+        "VPF-000243": {
+            "food_name": "Cháo gà"
+        },
+        "VPF-000244": {
+            "food_name": "Cháo lòng"
+        },
+        "VPF-000245": {
+            "food_name": "Cháo lươn"
+        },
+        "SFF-121064": {
+            "food_name": "Cơm bụi"
+        },
+        "SFF-211053": {
+            "food_name": "Cháo trai sườn"
+        },
+        "SFF-211085": {
+            "food_name": "Bánh mì - xôi chảo"
+        },
+        "SFF-213082": {
+            "food_name": "Cháo khoái"
+        },
+        "SFF-211023": {
+            "food_name": "Cháo ếch"
+        },
+        "SFF-213021": {
+            "food_name": "Cháo lươn cay"
+        },
+        "SFF-122003": {
+            "food_name": "Xôi trắng thịt trứng"
+        },
+        "SFF-121057": {
+            "food_name": "Cháo lòng lợn"
+        },
+        "SFF-122002": {
+            "food_name": "Xôi lạc vừng ruốc"
+        },
+        "SFF-121065": {
+            "food_name": "Cơm suất (thịt, cá)"
+        },
+        "SFF-123007": {
+            "food_name": "Cơm bình dân (cá, thịt, tôm, đậu)"
+        },
+        "SFF-123005": {
+            "food_name": "Cơm bình dân (thịt gà, tôm, thịt lợn ba chỉ)"
+        },
+        "SFF-123004": {
+            "food_name": "Cơm bình dân (cá nục, thịt ba chỉ)"
+        },
+        "SFF-112003": {
+            "food_name": "Cơm rang dưa bò"
+        },
+        "SFF-213034": {
+            "food_name": "Cơm suất (sườn, đậu, chả lá lốt)"
+        },
+        "SFF-113059": {
+            "food_name": "Xôi xéo thịt"
+        },
+        "SFF-112024": {
+            "food_name": "Xôi xíu"
+        },
+        "VPF-000010": {
+            "food_name": "Cơm suất văn phòng (Thịt nạc vai, đậu phụ)"
+        },
+        "VPF-000013": {
+            "food_name": "Cơm sườn"
+        },
+        "VPF-000348": {
+            "food_name": "Xôi bánh khúc"
+        },
+        "VPF-000361": {
+            "food_name": "Xôi trứng ốp la"
+        },
+        "SFF-213036": {
+            "food_name": "Cơm suất (cá, trứng, thịt)"
+        },
+        "SFF-121067": {
+            "food_name": "Cơm suất (trứng, thịt ba chỉ)"
+        },
+        "VPF-000233": {
+            "food_name": "Bún riêu cua"
+        },
+        "VPF-000278": {
+            "food_name": "Phở gà bình dân"
+        },
+        "VPF-000275": {
+            "food_name": "Phở bò xào"
+        },
+        "VPF-000267": {
+            "food_name": "Mỳ vịt tiềm"
+        },
+        "VPF-000255": {
+            "food_name": "Hủ tiếu nước"
+        },
+        "VPF-000266": {
+            "food_name": "Mỳ vằn thắn, sủi cảo"
+        },
+        "VPF-000263": {
+            "food_name": "Mỳ spaghetti thịt bò"
+        },
+        "VPF-000262": {
+            "food_name": "Mỳ spaghetti hải sản"
+        },
+        "VPF-000261": {
+            "food_name": "Mỳ Quảng"
+        },
+        "VPF-000260": {
+            "food_name": "Miến ngan"
+        },
+        "VPF-000259": {
+            "food_name": "Miến lươn xào"
+        },
+        "VPF-000258": {
+            "food_name": "Miến lươn nước"
+        },
+        "VPF-000257": {
+            "food_name": "Miến gà"
+        },
+        "VPF-000215": {
+            "food_name": "Bánh canh thịt gà"
+        },
+        "VPF-000195": {
+            "food_name": "Bánh đa cuốn thập cẩm"
+        },
+        "VPF-000230": {
+            "food_name": "Bún lòng lợn"
+        },
+        "VPF-000236": {
+            "food_name": "Bún vịt"
+        },
+        "VPF-000277": {
+            "food_name": "Phở gà 24h"
+        },
+        "VPF-000256": {
+            "food_name": "Hủ tiếu xào hải sản"
+        },
+        "VPF-000279": {
+            "food_name": "Phở xào tim cật"
+        },
+        "VPF-000223": {
+            "food_name": "Bún chả"
+        },
+        "VPF-000307": {
+            "food_name": "Bánh mỳ kẹp thập cẩm"
+        },
+        "VPF-000235": {
+            "food_name": "Bún thang"
+        },
+        "VPF-000231": {
+            "food_name": "Bún nem"
+        },
+        "VPF-000228": {
+            "food_name": "Bún đậu mắm tôm thịt chân giò"
+        },
+        "VPF-000226": {
+            "food_name": "Bún dọc mùng thịt chân giò"
+        },
+        "VPF-000224": {
+            "food_name": "Bún dọc mùng mọc"
+        },
+        "VPF-000229": {
+            "food_name": "Bún giả cầy"
+        },
+        "VPF-000220": {
+            "food_name": "Bún bò Nam Bộ"
+        },
+        "VPF-000271": {
+            "food_name": "Phở bò sốt vang"
+        },
+        "VPF-000310": {
+            "food_name": "Bánh mỳ pate"
+        },
+        "VPF-000219": {
+            "food_name": "Bún bò giò heo (Huế)"
+        },
+        "VPF-000312": {
+            "food_name": "Bánh mỳ sốt vang"
+        },
+        "VPF-000216": {
+            "food_name": "Bánh canh thịt heo"
+        },
+        "VPF-000217": {
+            "food_name": "Bánh đa nấu thịt"
+        },
+        "VPF-000293": {
+            "food_name": "Bánh cuốn thịt"
+        },
+        "VPF-000126": {
+            "food_name": "Đùi gà rán"
+        },
+        "VPF-000210": {
+            "food_name": "Nộm hoa chuối thịt gà"
+        },
+        "VPF-000434": {
+            "food_name": "Thịt bò hộp"
+        },
+        "VPF-000449": {
+            "food_name": "Khoai lang luộc"
+        },
+        "VPF-000438": {
+            "food_name": "Chả mực"
+        },
+        "VPF-000333": {
+            "food_name": "Bánh rán mặn"
+        },
+        "VPF-000102": {
+            "food_name": "Bò nướng"
+        },
+        "VPF-000103": {
+            "food_name": "Cá trê nướng"
+        },
+        "VPF-000104": {
+            "food_name": "Chim câu nướng"
+        },
+        "VPF-000106": {
+            "food_name": "Sò huyết nướng mỡ hành"
+        },
+        "VPF-000107": {
+            "food_name": "Thịt lợn ba chỉ quay"
+        },
+        "VPF-000110": {
+            "food_name": "Tôm nướng"
+        },
+        "VPF-000099": {
+            "food_name": "Tim lợn luộc"
+        },
+        "VPF-000131": {
+            "food_name": "Mực ống nhồi thịt chiên bơ"
+        },
+        "VPF-000048": {
+            "food_name": "Đậu phụ kho nấm"
+        },
+        "VPF-000196": {
+            "food_name": "Bò cuốn lá cải"
+        },
+        "VPF-000208": {
+            "food_name": "Nem lụi"
+        },
+        "VPF-000051": {
+            "food_name": "Lươn om chuối đậu"
+        },
+        "VPF-000049": {
+            "food_name": "Đậu phụ kho thịt"
+        },
+        "VPF-000050": {
+            "food_name": "Gà Tần thuốc bắc"
+        },
+        "VPF-000042": {
+            "food_name": "Cá Ngừ kho dứa"
+        },
+        "VPF-000203": {
+            "food_name": "Gỏi ngó sen"
+        },
+        "VPF-000054": {
+            "food_name": "Thịt bò sốt vang"
+        },
+        "VPF-000055": {
+            "food_name": "Thịt chân giò nấu đông"
+        },
+        "VPF-000082": {
+            "food_name": "Ốc nhồi hấp"
+        },
+        "VPF-000137": {
+            "food_name": "Thịt ếch tẩm bột chiên"
+        },
+        "VPF-000101": {
+            "food_name": "Bê nướng"
+        },
+        "VPF-000136": {
+            "food_name": "Thịt bò bít tết khoai tây chiên"
+        },
+        "VPF-000134": {
+            "food_name": "Ngô chiên"
+        },
+        "VPF-000132": {
+            "food_name": "Mực trứng chiên"
+        },
+        "VPF-000123": {
+            "food_name": "Đậu phụ nhồi thịt sốt cà chua"
+        },
+        "VPF-000120": {
+            "food_name": "Cánh gà tẩm bột rán"
+        },
+        "VPF-000109": {
+            "food_name": "Thịt lợn xiên nướng"
+        },
+        "SFF-113072": {
+            "food_name": "Hamburger Bò"
+        },
+        "HAN-113053": {
+            "food_name": "Bánh cuốn"
+        },
+        "HAN-122030": {
+            "food_name": "Bánh giò"
+        },
+        "HAN-111002": {
+            "food_name": "Bánh cuốn nóng"
+        },
+        "VPF-000336": {
+            "food_name": "Bánh xèo"
+        },
+        "SFF-123047": {
+            "food_name": "Bánh crepe mặn"
+        },
+        "SFF-123048": {
+            "food_name": "Bánh crepe ngọt"
+        },
+        "SFF-122058": {
+            "food_name": "Bánh crepe socola chuối"
+        },
+        "SFF-122057": {
+            "food_name": "Bánh crepe xúc xích"
+        },
+        "HAN-122040": {
+            "food_name": "Bánh nếp"
+        },
+        "HAN-122052": {
+            "food_name": "Bánh tẻ"
+        },
+        "HAP-211054": {
+            "food_name": "Bánh bèo"
+        },
+        "HAP-211002": {
+            "food_name": "Bánh đúc tàu"
+        },
+        "HAP-223022": {
+            "food_name": "Bánh dày giò"
+        },
+        "HAN-113026": {
+            "food_name": "Bánh trôi"
+        },
+        "HAN-113099": {
+            "food_name": "Bánh trôi tàu"
+        },
+        "HAN-112053": {
+            "food_name": "Bánh bột lọc"
+        },
+        "VPF-000289": {
+            "food_name": "Bánh chay"
+        },
+        "HAN-122039": {
+            "food_name": "Bánh dày ngọt"
+        },
+        "SFF-121020": {
+            "food_name": "Bánh ngô"
+        },
+        "HAN-122038": {
+            "food_name": "Bánh dày"
+        },
+        "VPF-000253": {
+            "food_name": "Súp nấm gà"
+        },
+        "VPF-000025": {
+            "food_name": "Canh cải xanh thịt nạc"
+        },
+        "VPF-000284": {
+            "food_name": "Lẩu hải sản"
+        },
+        "VPF-000020": {
+            "food_name": "Canh bí đỏ thịt nạt"
+        },
+        "VPF-000022": {
+            "food_name": "Canh cá mè nấu chuối"
+        },
+        "VPF-000024": {
+            "food_name": "Canh cà tím nấu bung"
+        },
+        "VPF-000018": {
+            "food_name": "Canh bầu nấu tôm"
+        },
+        "VPF-000027": {
+            "food_name": "Canh đậu, thịt, cà chua"
+        },
+        "VPF-000029": {
+            "food_name": "Canh đu đủ xanh, thịt nạc"
+        },
+        "VPF-000033": {
+            "food_name": "Canh rau ngót nấu thịt"
+        },
+        "VPF-000037": {
+            "food_name": "Canh trai nấu chua"
+        },
+        "VPF-000026": {
+            "food_name": "Canh chân giò nấu măng"
+        },
+        "VPF-000028": {
+            "food_name": "Canh đậu trắng nấu xương lợn"
+        },
+        "VPF-000030": {
+            "food_name": "Canh khoai sọ nấu xương, rau rút"
+        },
+        "VPF-000036": {
+            "food_name": "Canh sườn khoai tây, cà rốt"
+        },
+        "SFF-213009": {
+            "food_name": "Sữa chua chân trâu"
+        },
+        "SFF-113031": {
+            "food_name": "Sữa chua thạch lá nếp"
+        },
+        "VPF-000386": {
+            "food_name": "Sữa chua có đường Ba Vì"
+        },
+        "SFF-112039": {
+            "food_name": "Sữa chua trân châu"
+        },
+        "VPF-000372": {
+            "food_name": "Sữa chua mít"
+        },
+        "SFF-112046": {
+            "food_name": "Sữa chua nếp cẩm, mít, caramen"
+        },
+        "SFF-112041": {
+            "food_name": "Sữa chua nếp cẩm"
+        },
+        "VPF-000384": {
+            "food_name": "Sữa bột tách béo"
+        },
+        "SFF-211035": {
+            "food_name": "Sữa chua uống lá nếp"
+        },
+        "SFF-213062": {
+            "food_name": "Sữa chua kem"
+        },
+        "SFF-213063": {
+            "food_name": "Kem sữa chua trân châu"
+        },
+        "SFF-213008": {
+            "food_name": "Sữa chua gạo tím"
+        },
+        "SFF-112042": {
+            "food_name": "Sữa tươi trân châu"
+        },
+        "SFF-112040": {
+            "food_name": "Sữa chua đậu xanh rau má"
+        },
+        "VPF-000191": {
+            "food_name": "Thịt chim câu xào răm"
+        },
+        "VPF-000186": {
+            "food_name": "Thịt bò xào hoa thiên lý"
+        },
+        "VPF-000168": {
+            "food_name": "Mực xào thập cẩm"
+        },
+        "VPF-000167": {
+            "food_name": "Mực xào dứa"
+        },
+        "VPF-000161": {
+            "food_name": "Gan xào giá"
+        },
+        "VPF-000160": {
+            "food_name": "Ếch xào măng"
+        },
+        "VPF-000158": {
+            "food_name": "Củ cải xào trứng"
+        },
+        "VPF-000188": {
+            "food_name": "Thịt bò xào măng"
+        },
+        "VPF-000185": {
+            "food_name": "Thịt bò xào hành tây, cà chua"
+        },
+        "VPF-000183": {
+            "food_name": "Thịt bò xào dứa"
+        },
+        "VPF-000194": {
+            "food_name": "Tim bầu dục xào cần tỏi"
+        },
+        "VPF-000192": {
+            "food_name": "Thịt trâu xào rau muống"
+        },
+        "VPF-000190": {
+            "food_name": "Thịt bò xào su su"
+        },
+        "VPF-000189": {
+            "food_name": "Thịt bò xào nấm"
+        },
+        "VPF-000406": {
+            "food_name": "Đào"
+        },
+        "VPF-000401": {
+            "food_name": "Chuối tiêu"
+        },
+        "VPF-000410": {
+            "food_name": "Lê"
+        },
+        "VPF-000418": {
+            "food_name": "Quả bơ vỏ xanh"
+        },
+        "VPF-000419": {
+            "food_name": "Quả kiwi"
+        },
+        "VPF-000421": {
+            "food_name": "Sầu riêng"
+        },
+        "VPF-000422": {
+            "food_name": "Táo ta"
+        },
+        "VPF-000400": {
+            "food_name": "Chuối tây"
+        },
+        "VPF-000427": {
+            "food_name": "Xoài"
+        },
+        "VPF-000429": {
+            "food_name": "Mít khô"
+        }
+    },
+    "food_index_exact": {
+        "cháo trai": [
+            "VPF-000250"
+        ],
+        "cháo bầu dục": [
+            "VPF-000237"
+        ],
+        "cháo tim": [
+            "VPF-000249"
+        ],
+        "xôi gà": [
+            "VPF-000353"
+        ],
+        "cơm rang thập cẩm": [
+            "VPF-000004"
+        ],
+        "cháo vịt": [
+            "VPF-000251"
+        ],
+        "cơm suất văn phòng thịt ba chỉ đậu phụ": [
+            "VPF-000012"
+        ],
+        "cháo chim câu": [
+            "VPF-000238"
+        ],
+        "cháo gà": [
+            "VPF-000243"
+        ],
+        "cháo lòng": [
+            "VPF-000244"
+        ],
+        "cháo lươn": [
+            "VPF-000245"
+        ],
+        "cơm bụi": [
+            "SFF-121064"
+        ],
+        "cháo trai sườn": [
+            "SFF-211053"
+        ],
+        "bánh mì xôi chảo": [
+            "SFF-211085"
+        ],
+        "cháo khoái": [
+            "SFF-213082"
+        ],
+        "cháo ếch": [
+            "SFF-211023"
+        ],
+        "cháo lươn cay": [
+            "SFF-213021"
+        ],
+        "xôi trắng thịt trứng": [
+            "SFF-122003"
+        ],
+        "cháo lòng lợn": [
+            "SFF-121057"
+        ],
+        "xôi lạc vừng ruốc": [
+            "SFF-122002"
+        ],
+        "cơm suất thịt cá": [
+            "SFF-121065"
+        ],
+        "cơm bình dân cá thịt tôm đậu": [
+            "SFF-123007"
+        ],
+        "cơm bình dân thịt gà tôm thịt lợn ba chỉ": [
+            "SFF-123005"
+        ],
+        "cơm bình dân cá nục thịt ba chỉ": [
+            "SFF-123004"
+        ],
+        "cơm rang dưa bò": [
+            "SFF-112003"
+        ],
+        "cơm suất sườn đậu chả lá lốt": [
+            "SFF-213034"
+        ],
+        "xôi xéo thịt": [
+            "SFF-113059"
+        ],
+        "xôi xíu": [
+            "SFF-112024"
+        ],
+        "cơm suất văn phòng thịt nạc vai đậu phụ": [
+            "VPF-000010"
+        ],
+        "cơm sườn": [
+            "VPF-000013"
+        ],
+        "xôi bánh khúc": [
+            "VPF-000348"
+        ],
+        "xôi trứng ốp la": [
+            "VPF-000361"
+        ],
+        "cơm suất cá trứng thịt": [
+            "SFF-213036"
+        ],
+        "cơm suất trứng thịt ba chỉ": [
+            "SFF-121067"
+        ],
+        "bún riêu cua": [
+            "VPF-000233"
+        ],
+        "phở gà bình dân": [
+            "VPF-000278"
+        ],
+        "phở bò xào": [
+            "VPF-000275"
+        ],
+        "mỳ vịt tiềm": [
+            "VPF-000267"
+        ],
+        "hủ tiếu nước": [
+            "VPF-000255"
+        ],
+        "mỳ vằn thắn sủi cảo": [
+            "VPF-000266"
+        ],
+        "mỳ spaghetti thịt bò": [
+            "VPF-000263"
+        ],
+        "mỳ spaghetti hải sản": [
+            "VPF-000262"
+        ],
+        "mỳ quảng": [
+            "VPF-000261"
+        ],
+        "miến ngan": [
+            "VPF-000260"
+        ],
+        "miến lươn xào": [
+            "VPF-000259"
+        ],
+        "miến lươn nước": [
+            "VPF-000258"
+        ],
+        "miến gà": [
+            "VPF-000257"
+        ],
+        "bánh canh thịt gà": [
+            "VPF-000215"
+        ],
+        "bánh đa cuốn thập cẩm": [
+            "VPF-000195"
+        ],
+        "bún lòng lợn": [
+            "VPF-000230"
+        ],
+        "bún vịt": [
+            "VPF-000236"
+        ],
+        "phở gà 24h": [
+            "VPF-000277"
+        ],
+        "hủ tiếu xào hải sản": [
+            "VPF-000256"
+        ],
+        "phở xào tim cật": [
+            "VPF-000279"
+        ],
+        "bún chả": [
+            "VPF-000223"
+        ],
+        "bánh mỳ kẹp thập cẩm": [
+            "VPF-000307"
+        ],
+        "bún thang": [
+            "VPF-000235"
+        ],
+        "bún nem": [
+            "VPF-000231"
+        ],
+        "bún đậu mắm tôm thịt chân giò": [
+            "VPF-000228"
+        ],
+        "bún dọc mùng thịt chân giò": [
+            "VPF-000226"
+        ],
+        "bún dọc mùng mọc": [
+            "VPF-000224"
+        ],
+        "bún giả cầy": [
+            "VPF-000229"
+        ],
+        "bún bò nam bộ": [
+            "VPF-000220"
+        ],
+        "phở bò sốt vang": [
+            "VPF-000271"
+        ],
+        "bánh mỳ pate": [
+            "VPF-000310"
+        ],
+        "bún bò giò heo huế": [
+            "VPF-000219"
+        ],
+        "bánh mỳ sốt vang": [
+            "VPF-000312"
+        ],
+        "bánh canh thịt heo": [
+            "VPF-000216"
+        ],
+        "bánh đa nấu thịt": [
+            "VPF-000217"
+        ],
+        "bánh cuốn thịt": [
+            "VPF-000293"
+        ],
+        "đùi gà rán": [
+            "VPF-000126"
+        ],
+        "nộm hoa chuối thịt gà": [
+            "VPF-000210"
+        ],
+        "thịt bò hộp": [
+            "VPF-000434"
+        ],
+        "khoai lang luộc": [
+            "VPF-000449"
+        ],
+        "chả mực": [
+            "VPF-000438"
+        ],
+        "bánh rán mặn": [
+            "VPF-000333"
+        ],
+        "bò nướng": [
+            "VPF-000102"
+        ],
+        "cá trê nướng": [
+            "VPF-000103"
+        ],
+        "chim câu nướng": [
+            "VPF-000104"
+        ],
+        "sò huyết nướng mỡ hành": [
+            "VPF-000106"
+        ],
+        "thịt lợn ba chỉ quay": [
+            "VPF-000107"
+        ],
+        "tôm nướng": [
+            "VPF-000110"
+        ],
+        "tim lợn luộc": [
+            "VPF-000099"
+        ],
+        "mực ống nhồi thịt chiên bơ": [
+            "VPF-000131"
+        ],
+        "đậu phụ kho nấm": [
+            "VPF-000048"
+        ],
+        "bò cuốn lá cải": [
+            "VPF-000196"
+        ],
+        "nem lụi": [
+            "VPF-000208"
+        ],
+        "lươn om chuối đậu": [
+            "VPF-000051"
+        ],
+        "đậu phụ kho thịt": [
+            "VPF-000049"
+        ],
+        "gà tần thuốc bắc": [
+            "VPF-000050"
+        ],
+        "cá ngừ kho dứa": [
+            "VPF-000042"
+        ],
+        "gỏi ngó sen": [
+            "VPF-000203"
+        ],
+        "thịt bò sốt vang": [
+            "VPF-000054"
+        ],
+        "thịt chân giò nấu đông": [
+            "VPF-000055"
+        ],
+        "ốc nhồi hấp": [
+            "VPF-000082"
+        ],
+        "thịt ếch tẩm bột chiên": [
+            "VPF-000137"
+        ],
+        "bê nướng": [
+            "VPF-000101"
+        ],
+        "thịt bò bít tết khoai tây chiên": [
+            "VPF-000136"
+        ],
+        "ngô chiên": [
+            "VPF-000134"
+        ],
+        "mực trứng chiên": [
+            "VPF-000132"
+        ],
+        "đậu phụ nhồi thịt sốt cà chua": [
+            "VPF-000123"
+        ],
+        "cánh gà tẩm bột rán": [
+            "VPF-000120"
+        ],
+        "thịt lợn xiên nướng": [
+            "VPF-000109"
+        ],
+        "hamburger bò": [
+            "SFF-113072"
+        ],
+        "bánh cuốn": [
+            "HAN-113053"
+        ],
+        "bánh giò": [
+            "HAN-122030"
+        ],
+        "bánh cuốn nóng": [
+            "HAN-111002"
+        ],
+        "bánh xèo": [
+            "VPF-000336"
+        ],
+        "bánh crepe mặn": [
+            "SFF-123047"
+        ],
+        "bánh crepe ngọt": [
+            "SFF-123048"
+        ],
+        "bánh crepe socola chuối": [
+            "SFF-122058"
+        ],
+        "bánh crepe xúc xích": [
+            "SFF-122057"
+        ],
+        "bánh nếp": [
+            "HAN-122040"
+        ],
+        "bánh tẻ": [
+            "HAN-122052"
+        ],
+        "bánh bèo": [
+            "HAP-211054"
+        ],
+        "bánh đúc tàu": [
+            "HAP-211002"
+        ],
+        "bánh dày giò": [
+            "HAP-223022"
+        ],
+        "bánh trôi": [
+            "HAN-113026"
+        ],
+        "bánh trôi tàu": [
+            "HAN-113099"
+        ],
+        "bánh bột lọc": [
+            "HAN-112053"
+        ],
+        "bánh chay": [
+            "VPF-000289"
+        ],
+        "bánh dày ngọt": [
+            "HAN-122039"
+        ],
+        "bánh ngô": [
+            "SFF-121020"
+        ],
+        "bánh dày": [
+            "HAN-122038"
+        ],
+        "súp nấm gà": [
+            "VPF-000253"
+        ],
+        "canh cải xanh thịt nạc": [
+            "VPF-000025"
+        ],
+        "lẩu hải sản": [
+            "VPF-000284"
+        ],
+        "canh bí đỏ thịt nạt": [
+            "VPF-000020"
+        ],
+        "canh cá mè nấu chuối": [
+            "VPF-000022"
+        ],
+        "canh cà tím nấu bung": [
+            "VPF-000024"
+        ],
+        "canh bầu nấu tôm": [
+            "VPF-000018"
+        ],
+        "canh đậu thịt cà chua": [
+            "VPF-000027"
+        ],
+        "canh đu đủ xanh thịt nạc": [
+            "VPF-000029"
+        ],
+        "canh rau ngót nấu thịt": [
+            "VPF-000033"
+        ],
+        "canh trai nấu chua": [
+            "VPF-000037"
+        ],
+        "canh chân giò nấu măng": [
+            "VPF-000026"
+        ],
+        "canh đậu trắng nấu xương lợn": [
+            "VPF-000028"
+        ],
+        "canh khoai sọ nấu xương rau rút": [
+            "VPF-000030"
+        ],
+        "canh sườn khoai tây cà rốt": [
+            "VPF-000036"
+        ],
+        "sữa chua chân trâu": [
+            "SFF-213009"
+        ],
+        "sữa chua thạch lá nếp": [
+            "SFF-113031"
+        ],
+        "sữa chua có đường ba vì": [
+            "VPF-000386"
+        ],
+        "sữa chua trân châu": [
+            "SFF-112039"
+        ],
+        "sữa chua mít": [
+            "VPF-000372"
+        ],
+        "sữa chua nếp cẩm mít caramen": [
+            "SFF-112046"
+        ],
+        "sữa chua nếp cẩm": [
+            "SFF-112041"
+        ],
+        "sữa bột tách béo": [
+            "VPF-000384"
+        ],
+        "sữa chua uống lá nếp": [
+            "SFF-211035"
+        ],
+        "sữa chua kem": [
+            "SFF-213062"
+        ],
+        "kem sữa chua trân châu": [
+            "SFF-213063"
+        ],
+        "sữa chua gạo tím": [
+            "SFF-213008"
+        ],
+        "sữa tươi trân châu": [
+            "SFF-112042"
+        ],
+        "sữa chua đậu xanh rau má": [
+            "SFF-112040"
+        ],
+        "thịt chim câu xào răm": [
+            "VPF-000191"
+        ],
+        "thịt bò xào hoa thiên lý": [
+            "VPF-000186"
+        ],
+        "mực xào thập cẩm": [
+            "VPF-000168"
+        ],
+        "mực xào dứa": [
+            "VPF-000167"
+        ],
+        "gan xào giá": [
+            "VPF-000161"
+        ],
+        "ếch xào măng": [
+            "VPF-000160"
+        ],
+        "củ cải xào trứng": [
+            "VPF-000158"
+        ],
+        "thịt bò xào măng": [
+            "VPF-000188"
+        ],
+        "thịt bò xào hành tây cà chua": [
+            "VPF-000185"
+        ],
+        "thịt bò xào dứa": [
+            "VPF-000183"
+        ],
+        "tim bầu dục xào cần tỏi": [
+            "VPF-000194"
+        ],
+        "thịt trâu xào rau muống": [
+            "VPF-000192"
+        ],
+        "thịt bò xào su su": [
+            "VPF-000190"
+        ],
+        "thịt bò xào nấm": [
+            "VPF-000189"
+        ],
+        "đào": [
+            "VPF-000406"
+        ],
+        "chuối tiêu": [
+            "VPF-000401"
+        ],
+        "lê": [
+            "VPF-000410"
+        ],
+        "quả bơ vỏ xanh": [
+            "VPF-000418"
+        ],
+        "quả kiwi": [
+            "VPF-000419"
+        ],
+        "sầu riêng": [
+            "VPF-000421"
+        ],
+        "táo ta": [
+            "VPF-000422"
+        ],
+        "chuối tây": [
+            "VPF-000400"
+        ],
+        "xoài": [
+            "VPF-000427"
+        ],
+        "mít khô": [
+            "VPF-000429"
+        ],
+        "hủ tíu nước": [
+            "VPF-000255"
+        ],
+        "hủ tíu xào hải sản": [
+            "VPF-000256"
+        ],
+        "bơ vỏ xanh": [
+            "VPF-000418"
+        ],
+        "kiwi": [
+            "VPF-000419"
+        ]
+    },
+    "food_index_no_accent": {
+        "chao trai": [
+            "VPF-000250"
+        ],
+        "chao bau duc": [
+            "VPF-000237"
+        ],
+        "chao tim": [
+            "VPF-000249"
+        ],
+        "xoi ga": [
+            "VPF-000353"
+        ],
+        "com rang thap cam": [
+            "VPF-000004"
+        ],
+        "chao vit": [
+            "VPF-000251"
+        ],
+        "com suat van phong thit ba chi dau phu": [
+            "VPF-000012"
+        ],
+        "chao chim cau": [
+            "VPF-000238"
+        ],
+        "chao ga": [
+            "VPF-000243"
+        ],
+        "chao long": [
+            "VPF-000244"
+        ],
+        "chao luon": [
+            "VPF-000245"
+        ],
+        "com bui": [
+            "SFF-121064"
+        ],
+        "chao trai suon": [
+            "SFF-211053"
+        ],
+        "banh mi xoi chao": [
+            "SFF-211085"
+        ],
+        "chao khoai": [
+            "SFF-213082"
+        ],
+        "chao ech": [
+            "SFF-211023"
+        ],
+        "chao luon cay": [
+            "SFF-213021"
+        ],
+        "xoi trang thit trung": [
+            "SFF-122003"
+        ],
+        "chao long lon": [
+            "SFF-121057"
+        ],
+        "xoi lac vung ruoc": [
+            "SFF-122002"
+        ],
+        "com suat thit ca": [
+            "SFF-121065"
+        ],
+        "com binh dan ca thit tom dau": [
+            "SFF-123007"
+        ],
+        "com binh dan thit ga tom thit lon ba chi": [
+            "SFF-123005"
+        ],
+        "com binh dan ca nuc thit ba chi": [
+            "SFF-123004"
+        ],
+        "com rang dua bo": [
+            "SFF-112003"
+        ],
+        "com suat suon dau cha la lot": [
+            "SFF-213034"
+        ],
+        "xoi xeo thit": [
+            "SFF-113059"
+        ],
+        "xoi xiu": [
+            "SFF-112024"
+        ],
+        "com suat van phong thit nac vai dau phu": [
+            "VPF-000010"
+        ],
+        "com suon": [
+            "VPF-000013"
+        ],
+        "xoi banh khuc": [
+            "VPF-000348"
+        ],
+        "xoi trung op la": [
+            "VPF-000361"
+        ],
+        "com suat ca trung thit": [
+            "SFF-213036"
+        ],
+        "com suat trung thit ba chi": [
+            "SFF-121067"
+        ],
+        "bun rieu cua": [
+            "VPF-000233"
+        ],
+        "pho ga binh dan": [
+            "VPF-000278"
+        ],
+        "pho bo xao": [
+            "VPF-000275"
+        ],
+        "my vit tiem": [
+            "VPF-000267"
+        ],
+        "hu tieu nuoc": [
+            "VPF-000255"
+        ],
+        "my van than sui cao": [
+            "VPF-000266"
+        ],
+        "my spaghetti thit bo": [
+            "VPF-000263"
+        ],
+        "my spaghetti hai san": [
+            "VPF-000262"
+        ],
+        "my quang": [
+            "VPF-000261"
+        ],
+        "mien ngan": [
+            "VPF-000260"
+        ],
+        "mien luon xao": [
+            "VPF-000259"
+        ],
+        "mien luon nuoc": [
+            "VPF-000258"
+        ],
+        "mien ga": [
+            "VPF-000257"
+        ],
+        "banh canh thit ga": [
+            "VPF-000215"
+        ],
+        "banh da cuon thap cam": [
+            "VPF-000195"
+        ],
+        "bun long lon": [
+            "VPF-000230"
+        ],
+        "bun vit": [
+            "VPF-000236"
+        ],
+        "pho ga 24h": [
+            "VPF-000277"
+        ],
+        "hu tieu xao hai san": [
+            "VPF-000256"
+        ],
+        "pho xao tim cat": [
+            "VPF-000279"
+        ],
+        "bun cha": [
+            "VPF-000223"
+        ],
+        "banh my kep thap cam": [
+            "VPF-000307"
+        ],
+        "bun thang": [
+            "VPF-000235"
+        ],
+        "bun nem": [
+            "VPF-000231"
+        ],
+        "bun dau mam tom thit chan gio": [
+            "VPF-000228"
+        ],
+        "bun doc mung thit chan gio": [
+            "VPF-000226"
+        ],
+        "bun doc mung moc": [
+            "VPF-000224"
+        ],
+        "bun gia cay": [
+            "VPF-000229"
+        ],
+        "bun bo nam bo": [
+            "VPF-000220"
+        ],
+        "pho bo sot vang": [
+            "VPF-000271"
+        ],
+        "banh my pate": [
+            "VPF-000310"
+        ],
+        "bun bo gio heo hue": [
+            "VPF-000219"
+        ],
+        "banh my sot vang": [
+            "VPF-000312"
+        ],
+        "banh canh thit heo": [
+            "VPF-000216"
+        ],
+        "banh da nau thit": [
+            "VPF-000217"
+        ],
+        "banh cuon thit": [
+            "VPF-000293"
+        ],
+        "dui ga ran": [
+            "VPF-000126"
+        ],
+        "nom hoa chuoi thit ga": [
+            "VPF-000210"
+        ],
+        "thit bo hop": [
+            "VPF-000434"
+        ],
+        "khoai lang luoc": [
+            "VPF-000449"
+        ],
+        "cha muc": [
+            "VPF-000438"
+        ],
+        "banh ran man": [
+            "VPF-000333"
+        ],
+        "bo nuong": [
+            "VPF-000102"
+        ],
+        "ca tre nuong": [
+            "VPF-000103"
+        ],
+        "chim cau nuong": [
+            "VPF-000104"
+        ],
+        "so huyet nuong mo hanh": [
+            "VPF-000106"
+        ],
+        "thit lon ba chi quay": [
+            "VPF-000107"
+        ],
+        "tom nuong": [
+            "VPF-000110"
+        ],
+        "tim lon luoc": [
+            "VPF-000099"
+        ],
+        "muc ong nhoi thit chien bo": [
+            "VPF-000131"
+        ],
+        "dau phu kho nam": [
+            "VPF-000048"
+        ],
+        "bo cuon la cai": [
+            "VPF-000196"
+        ],
+        "nem lui": [
+            "VPF-000208"
+        ],
+        "luon om chuoi dau": [
+            "VPF-000051"
+        ],
+        "dau phu kho thit": [
+            "VPF-000049"
+        ],
+        "ga tan thuoc bac": [
+            "VPF-000050"
+        ],
+        "ca ngu kho dua": [
+            "VPF-000042"
+        ],
+        "goi ngo sen": [
+            "VPF-000203"
+        ],
+        "thit bo sot vang": [
+            "VPF-000054"
+        ],
+        "thit chan gio nau dong": [
+            "VPF-000055"
+        ],
+        "oc nhoi hap": [
+            "VPF-000082"
+        ],
+        "thit ech tam bot chien": [
+            "VPF-000137"
+        ],
+        "be nuong": [
+            "VPF-000101"
+        ],
+        "thit bo bit tet khoai tay chien": [
+            "VPF-000136"
+        ],
+        "ngo chien": [
+            "VPF-000134"
+        ],
+        "muc trung chien": [
+            "VPF-000132"
+        ],
+        "dau phu nhoi thit sot ca chua": [
+            "VPF-000123"
+        ],
+        "canh ga tam bot ran": [
+            "VPF-000120"
+        ],
+        "thit lon xien nuong": [
+            "VPF-000109"
+        ],
+        "hamburger bo": [
+            "SFF-113072"
+        ],
+        "banh cuon": [
+            "HAN-113053"
+        ],
+        "banh gio": [
+            "HAN-122030"
+        ],
+        "banh cuon nong": [
+            "HAN-111002"
+        ],
+        "banh xeo": [
+            "VPF-000336"
+        ],
+        "banh crepe man": [
+            "SFF-123047"
+        ],
+        "banh crepe ngot": [
+            "SFF-123048"
+        ],
+        "banh crepe socola chuoi": [
+            "SFF-122058"
+        ],
+        "banh crepe xuc xich": [
+            "SFF-122057"
+        ],
+        "banh nep": [
+            "HAN-122040"
+        ],
+        "banh te": [
+            "HAN-122052"
+        ],
+        "banh beo": [
+            "HAP-211054"
+        ],
+        "banh duc tau": [
+            "HAP-211002"
+        ],
+        "banh day gio": [
+            "HAP-223022"
+        ],
+        "banh troi": [
+            "HAN-113026"
+        ],
+        "banh troi tau": [
+            "HAN-113099"
+        ],
+        "banh bot loc": [
+            "HAN-112053"
+        ],
+        "banh chay": [
+            "VPF-000289"
+        ],
+        "banh day ngot": [
+            "HAN-122039"
+        ],
+        "banh ngo": [
+            "SFF-121020"
+        ],
+        "banh day": [
+            "HAN-122038"
+        ],
+        "sup nam ga": [
+            "VPF-000253"
+        ],
+        "canh cai xanh thit nac": [
+            "VPF-000025"
+        ],
+        "lau hai san": [
+            "VPF-000284"
+        ],
+        "canh bi do thit nat": [
+            "VPF-000020"
+        ],
+        "canh ca me nau chuoi": [
+            "VPF-000022"
+        ],
+        "canh ca tim nau bung": [
+            "VPF-000024"
+        ],
+        "canh bau nau tom": [
+            "VPF-000018"
+        ],
+        "canh dau thit ca chua": [
+            "VPF-000027"
+        ],
+        "canh du du xanh thit nac": [
+            "VPF-000029"
+        ],
+        "canh rau ngot nau thit": [
+            "VPF-000033"
+        ],
+        "canh trai nau chua": [
+            "VPF-000037"
+        ],
+        "canh chan gio nau mang": [
+            "VPF-000026"
+        ],
+        "canh dau trang nau xuong lon": [
+            "VPF-000028"
+        ],
+        "canh khoai so nau xuong rau rut": [
+            "VPF-000030"
+        ],
+        "canh suon khoai tay ca rot": [
+            "VPF-000036"
+        ],
+        "sua chua chan trau": [
+            "SFF-213009"
+        ],
+        "sua chua thach la nep": [
+            "SFF-113031"
+        ],
+        "sua chua co duong ba vi": [
+            "VPF-000386"
+        ],
+        "sua chua tran chau": [
+            "SFF-112039"
+        ],
+        "sua chua mit": [
+            "VPF-000372"
+        ],
+        "sua chua nep cam mit caramen": [
+            "SFF-112046"
+        ],
+        "sua chua nep cam": [
+            "SFF-112041"
+        ],
+        "sua bot tach beo": [
+            "VPF-000384"
+        ],
+        "sua chua uong la nep": [
+            "SFF-211035"
+        ],
+        "sua chua kem": [
+            "SFF-213062"
+        ],
+        "kem sua chua tran chau": [
+            "SFF-213063"
+        ],
+        "sua chua gao tim": [
+            "SFF-213008"
+        ],
+        "sua tuoi tran chau": [
+            "SFF-112042"
+        ],
+        "sua chua dau xanh rau ma": [
+            "SFF-112040"
+        ],
+        "thit chim cau xao ram": [
+            "VPF-000191"
+        ],
+        "thit bo xao hoa thien ly": [
+            "VPF-000186"
+        ],
+        "muc xao thap cam": [
+            "VPF-000168"
+        ],
+        "muc xao dua": [
+            "VPF-000167"
+        ],
+        "gan xao gia": [
+            "VPF-000161"
+        ],
+        "ech xao mang": [
+            "VPF-000160"
+        ],
+        "cu cai xao trung": [
+            "VPF-000158"
+        ],
+        "thit bo xao mang": [
+            "VPF-000188"
+        ],
+        "thit bo xao hanh tay ca chua": [
+            "VPF-000185"
+        ],
+        "thit bo xao dua": [
+            "VPF-000183"
+        ],
+        "tim bau duc xao can toi": [
+            "VPF-000194"
+        ],
+        "thit trau xao rau muong": [
+            "VPF-000192"
+        ],
+        "thit bo xao su su": [
+            "VPF-000190"
+        ],
+        "thit bo xao nam": [
+            "VPF-000189"
+        ],
+        "dao": [
+            "VPF-000406"
+        ],
+        "chuoi tieu": [
+            "VPF-000401"
+        ],
+        "le": [
+            "VPF-000410"
+        ],
+        "qua bo vo xanh": [
+            "VPF-000418"
+        ],
+        "qua kiwi": [
+            "VPF-000419"
+        ],
+        "sau rieng": [
+            "VPF-000421"
+        ],
+        "tao ta": [
+            "VPF-000422"
+        ],
+        "chuoi tay": [
+            "VPF-000400"
+        ],
+        "xoai": [
+            "VPF-000427"
+        ],
+        "mit kho": [
+            "VPF-000429"
+        ],
+        "hu tiu nuoc": [
+            "VPF-000255"
+        ],
+        "hu tiu xao hai san": [
+            "VPF-000256"
+        ],
+        "bo vo xanh": [
+            "VPF-000418"
+        ],
+        "kiwi": [
+            "VPF-000419"
+        ]
+    },
+    "category_index": {
+        "banh an sang": [
+            "CAT001"
+        ],
+        "bun pho mi": [
+            "CAT002"
+        ],
+        "canh sup": [
+            "CAT003"
+        ],
+        "com xoi chao": [
+            "CAT004"
+        ],
+        "mon man dam": [
+            "CAT005"
+        ],
+        "mon xao": [
+            "CAT006"
+        ],
+        "sua che pham": [
+            "CAT007"
+        ],
+        "trai cay": [
+            "CAT008"
+        ],
+        "banh va an sang": [
+            "CAT001"
+        ],
+        "mon man": [
+            "CAT005"
+        ],
+        "do xao": [
+            "CAT006"
+        ],
+        "sua va che pham": [
+            "CAT007"
+        ],
+        "che pham tu sua": [
+            "CAT007"
+        ],
+        "san pham tu sua": [
+            "CAT007"
+        ],
+        "hoa qua": [
+            "CAT008"
+        ],
+        "trai qua": [
+            "CAT008"
+        ]
+    },
+    "category_catalog": {
+        "CAT001": "Bánh & Ăn sáng",
+        "CAT002": "Bún / Phở / Mì",
+        "CAT003": "Canh / Súp",
+        "CAT004": "Cơm / Xôi / Cháo",
+        "CAT005": "Món mặn / Đạm",
+        "CAT006": "Món xào",
+        "CAT007": "Sữa & Chế phẩm",
+        "CAT008": "Trái cây"
+    },
+    "food_meal_map": {
+        "HAN-111002": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-112053": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-113026": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-113053": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-113099": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-122030": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-122038": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-122039": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-122040": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAN-122052": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAP-211002": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAP-211054": [
+            "breakfast",
+            "lunch"
+        ],
+        "HAP-223022": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-112003": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-112024": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-112039": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-112040": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-112041": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-112042": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-112046": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-113031": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-113059": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-113072": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-121020": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-121057": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-121064": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-121065": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-121067": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-122002": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-122003": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-122057": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-122058": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-123004": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-123005": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-123007": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-123047": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-123048": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-211023": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-211035": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-211053": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-211085": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-213008": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-213009": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-213021": [
+            "breakfast",
+            "lunch"
+        ],
+        "SFF-213034": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-213036": [
+            "dinner",
+            "lunch"
+        ],
+        "SFF-213062": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-213063": [
+            "breakfast",
+            "snack"
+        ],
+        "SFF-213082": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000004": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000010": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000012": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000013": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000018": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000020": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000022": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000024": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000025": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000026": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000027": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000028": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000029": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000030": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000033": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000036": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000037": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000042": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000048": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000049": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000050": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000051": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000054": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000055": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000082": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000099": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000101": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000102": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000103": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000104": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000106": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000107": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000109": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000110": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000120": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000123": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000126": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000131": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000132": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000134": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000136": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000137": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000158": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000160": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000161": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000167": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000168": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000183": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000185": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000186": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000188": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000189": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000190": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000191": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000192": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000194": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000195": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000196": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000203": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000208": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000210": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000215": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000216": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000217": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000219": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000220": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000223": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000224": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000226": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000228": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000229": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000230": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000231": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000233": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000235": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000236": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000237": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000238": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000243": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000244": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000245": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000249": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000250": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000251": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000253": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000255": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000256": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000257": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000258": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000259": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000260": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000261": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000262": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000263": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000266": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000267": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000271": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000275": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000277": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000278": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000279": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000284": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000289": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000293": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000307": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000310": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000312": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000333": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000336": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000348": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000353": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000361": [
+            "breakfast",
+            "lunch"
+        ],
+        "VPF-000372": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000384": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000386": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000400": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000401": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000406": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000410": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000418": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000419": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000421": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000422": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000427": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000429": [
+            "breakfast",
+            "snack"
+        ],
+        "VPF-000434": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000438": [
+            "dinner",
+            "lunch"
+        ],
+        "VPF-000449": [
+            "breakfast",
+            "snack"
+        ]
+    },
+    "meal_rules": {
+        "breakfast": [
+            "bua sang",
+            "an sang",
+            "buoi sang",
+            "sang nay"
+        ],
+        "lunch": [
+            "bua trua",
+            "an trua",
+            "buoi trua",
+            "trua nay"
+        ],
+        "dinner": [
+            "bua toi",
+            "an toi",
+            "buoi toi"
+        ],
+        "snack": [
+            "bua phu",
+            "an phu",
+            "an vat",
+            "an xe",
+            "bua an phu",
+            "bua nhe",
+            "an nhe",
+            "mon phu"
+        ]
+    },
+    "meal_types": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snack"
+    ],
+    "max_alias_words": 10,
+    "money_pattern": "(?<![\\w.,+\\-−])([+\\-−]?\\d+(?:[.,]\\d+)*)\\s*(nghin dong|ngan dong|nghin|ngan|k|vnd|dong|d)(?!\\w)"
+}

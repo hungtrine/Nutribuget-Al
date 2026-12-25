@@ -1,0 +1,83 @@
+split|text|intent|food|meal|budget
+dev|Hôm nay ăn gì với 60k|recommend|||60000
+dev|Gợi ý bữa ăn khoảng 70k một ngày|recommend|||70000
+dev|Lên menu tối đa 80k nha|recommend|||80000
+dev|Có 7 chục thì ăn sao cho đủ chất|recommend|||70000
+dev|Tối ưu thực đơn với 80000 đồng|recommend|||80000
+dev|Tạo thực đơn dưới 90 ngàn|recommend|||90000
+dev|xep giup minh bua an hom nay tam 65k|recommend|||65000
+dev|Mai ăn gì cho rẻ mà no|recommend|||
+dev|Lên lịch ăn cho mai, 100k|recommend|||100000
+dev|Ngân sách 60-80k thì ăn gì|recommend|||
+dev|Thèm bún bò huế quá|craving|Bún bò giò heo (Huế)||
+dev|Trưa nay cho mình bún riêu|craving|Bún riêu cua|lunch|
+dev|Sáng mai muốn ăn bánh mì pate|craving|Bánh mỳ pate|breakfast|
+dev|toi muon an com tam|craving|Cơm sườn||
+dev|Chiều nay thèm chuối|craving|Chuối tiêu|snack|
+dev|Mình muốn ăn mì quảng bữa trưa|craving|Mỳ Quảng|lunch|
+dev|Ước gì được ăn lẩu tối nay|craving|Lẩu hải sản|dinner|
+dev|Thêm táo vào bữa phụ|craving|Táo ta|snack|
+dev|Cho xin tô phở gà|craving|Phở gà bình dân||
+dev|Đổi bữa trưa sang phở gà|substitute|Phở gà bình dân|lunch|
+dev|Bữa sáng cho món khác đi|substitute||breakfast|
+dev|Thay cơm sườn bằng bún chả|substitute|||
+dev|Ngán xôi gà rồi, đổi giúp mình|substitute|Xôi gà||
+dev|Không thích món tối, kiếm món khác|substitute||dinner|
+dev|đổi món trưa|substitute||lunch|
+dev|Mới ăn phở gà hồi sáng, tính lại|replan|Phở gà bình dân|breakfast|
+dev|Trưa nay lỡ ăn cơm tấm rồi|replan|Cơm sườn|lunch|
+dev|Sáng ăn hết 20k, còn 50k thì tính lại giúp|replan||breakfast|50000
+dev|Tôi đã ăn bún riêu bữa trưa, cập nhật thực đơn|replan|Bún riêu cua|lunch|
+dev|an xoi ga sang nay roi, tinh lai di|replan|Xôi gà|breakfast|
+dev|Xin chào bạn nha|other||| 
+dev|Cảm ơn nhiều nghen|other||| 
+dev|Bạn làm được gì|other||| 
+dev|Phở gà bao nhiêu calo|other|Phở gà bình dân||
+dev|Chuỗi cửa hàng nào bán rẻ|other||| 
+dev|Đừng lên thực đơn nữa|other||| 
+dev|Cách nấu bún riêu|other|Bún riêu cua||
+dev|Tạo thực đơn với 70k|recommend|||70000
+dev|Ăn sao cho no lâu với 75k|recommend|||75000
+dev|Tôi bị táo bón nên ăn gì|recommend||| 
+test|Nay có 65k ăn gì được ta|recommend|||65000
+test|Gợi ý thực đơn không quá 85k|recommend|||85000
+test|Lập giúp em thực đơn tầm 1 trăm nghìn|recommend|||100000
+test|Xếp bữa cho ngày mai 90k nhé|recommend|||90000
+test|toi uu thuc don 75000 dong|recommend|||75000
+test|Trong túi còn đúng 55k, lên thực đơn giùm|recommend|||55000
+test|Cuối tháng rồi, lên menu 50 ngàn thôi|recommend|||50000
+test|Hôm nay nên ăn món gì đây|recommend||| 
+test|Lên cho tui cái thực đơn 8 chục|recommend|||80000
+test|Mỗi ngày 70.000đ thì ăn thế nào|recommend|||70000
+test|Đang thèm mì vằn thắn|craving|Mỳ vằn thắn, sủi cảo||
+test|Tối nay làm tô bún riêu đi|craving|Bún riêu cua|dinner|
+test|Cho em dĩa cơm tấm bữa trưa|craving|Cơm sườn|lunch|
+test|them banh mi sot vang sang mai|craving|Bánh mỳ sốt vang|breakfast|
+test|Muốn ăn đậu hũ kho nấm|craving|Đậu phụ kho nấm||
+test|Tự nhiên muốn húp cháo gà ghê|craving|Cháo gà||
+test|Bữa phụ mình muốn ăn xoài|craving|Xoài|snack|
+test|Trưa mai ăn bún chả nha|craving|Bún chả|lunch|
+test|Mình khoái miến gà, thêm vô bữa sáng|craving|Miến gà|breakfast|
+test|Thèm trứng ốp la|craving|Xôi trứng ốp la||
+test|Đổi bữa tối thành bún chả|substitute|Bún chả|dinner|
+test|Bữa trưa đổi qua món khác giúp mình|substitute||lunch|
+test|Thay bữa phụ bằng trái cây|substitute||snack|
+test|Chán bữa sáng này quá, cho món khác|substitute||breakfast|
+test|doi mon toi di|substitute||dinner|
+test|Không ưng bữa trưa, thay giùm|substitute||lunch|
+test|Mình không muốn ăn phở gà nữa, đổi món|substitute|Phở gà bình dân||
+test|Có món nào khác cho bữa tối không|substitute||dinner|
+test|Sáng nay ăn bún bò huế rồi, tính lại giùm|replan|Bún bò giò heo (Huế)|breakfast|
+test|Vừa ăn cơm tấm xong buổi trưa, xếp lại mấy bữa sau|replan|Cơm sườn|lunch|
+test|Hồi trưa mình ăn mì quảng, tối ưu lại|replan|Mỳ Quảng|lunch|
+test|Lỡ ăn bánh mì pate hồi sáng, giờ sao|replan|Bánh mỳ pate|breakfast|
+test|Trưa ăn hết 35k rồi, còn 40k tính lại|replan||lunch|40000
+test|toi da an chao ga bua sang, tinh lai thuc don|replan|Cháo gà|breakfast|
+test|Đã ăn 2 bữa rồi, tính phần còn lại|replan||| 
+test|Alo bạn ơi|other||| 
+test|Cám ơn, để mình xem|other||| 
+test|Bạn tên gì|other||| 
+test|Bún chả giá bao nhiêu|other|Bún chả||
+test|Khỏi cần lên thực đơn|other||| 
+test|Hôm nay mưa to quá|other||| 
+test|Ai tạo ra bạn|other||| 

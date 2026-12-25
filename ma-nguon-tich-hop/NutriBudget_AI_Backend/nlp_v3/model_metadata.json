@@ -1,0 +1,48 @@
+{
+    "selected_model": "SVM_Char_V3",
+    "model_file": "intent_svm_v3.joblib",
+    "baseline_model": "SVM_Char_V2",
+    "dataset_version": "2.0",
+    "contract_version": "V1.0",
+    "intent_labels": [
+        "recommend",
+        "craving",
+        "substitute",
+        "replan",
+        "other"
+    ],
+    "seed": 42,
+    "train_samples_original": 2100,
+    "train_samples_augmented": 4200,
+    "validation_samples": 450,
+    "test_samples": 450,
+    "independent_test_samples": 200,
+    "independent_test_source": "simulated_manual_challenge",
+    "preprocessing": "NFC, lowercase, whitespace normalization",
+    "augmentation": "accent_removal",
+    "sklearn_version": "1.6.1",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0",
+    "training_time_seconds": 1.6591260229997715,
+    "independent_test_metrics": [
+        {
+            "Model": "SVM_Char_V2",
+            "Samples": 200,
+            "Correct": 143,
+            "Accuracy": 0.715,
+            "Precision": 0.7372053872053872,
+            "Recall": 0.715,
+            "Macro_F1": 0.7016696250951737
+        },
+        {
+            "Model": "SVM_Char_V3",
+            "Samples": 200,
+            "Correct": 177,
+            "Accuracy": 0.885,
+            "Precision": 0.8880289528659093,
+            "Recall": 0.885,
+            "Macro_F1": 0.8827139678986464
+        }
+    ],
+    "deployment_status": "candidate"
+}

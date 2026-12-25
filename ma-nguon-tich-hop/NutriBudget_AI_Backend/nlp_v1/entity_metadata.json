@@ -1,0 +1,12 @@
+{
+    "module_version": "1.0",
+    "contract_version": "V1.0",
+    "database_version": "V4",
+    "food_catalog_size": 177,
+    "database_sha256": "8fadfd7f5d5f6fde5059a17d1f8dab91830f32cc04d5a1c51886c2b4753d8e35",
+    "food_csv_sha256": "bfda032a80441a2e0879995b3bfaa2f783aac6a3930cd48314bc906555c9fb07",
+    "entity_macro_f1": 0.9722222222222222,
+    "exact_match_accuracy": 0.9166666666666666,
+    "manual_test_size": 24,
+    "deployment_status": "candidate"
+}

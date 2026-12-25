@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: nutribudget-ai
+    runtime: python
+    plan: free
+    rootDir: NutriBudget_AI_Backend
+    # Có rootDir thì Render chỉ tự deploy khi thư mục đó đổi, nên phải khai thêm thư mục giao diện
+    buildFilter:
+      paths:
+        - NutriBudget_AI_Backend/**
+        - nutribudget-chatbot/**
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: NB_STATE_DB
+        value: /tmp/nutribudget_sessions.sqlite3
+      # Giảm bộ nhớ khi nhiều người dùng cùng lúc (gói miễn phí chỉ có 512 MB)
+      - key: MALLOC_ARENA_MAX
+        value: "2"

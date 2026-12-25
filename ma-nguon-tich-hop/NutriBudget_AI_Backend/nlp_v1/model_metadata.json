@@ -1,0 +1,23 @@
+{
+    "selected_model": "SVM_Char_V2",
+    "model_file": "intent_svm_v2.joblib",
+    "dataset_version": "1.0",
+    "contract_version": "V1.0",
+    "intent_labels": [
+        "recommend",
+        "craving",
+        "substitute",
+        "replan",
+        "other"
+    ],
+    "seed": 42,
+    "train_samples_v1": 550,
+    "train_samples_v2": 1100,
+    "augmentation": "accent_removal",
+    "preprocessing": "NFC, lowercase, whitespace normalization",
+    "python_version": "3.13.18",
+    "sklearn_version": "1.6.1",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0",
+    "deployment_status": "candidate"
+}

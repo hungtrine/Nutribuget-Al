@@ -1,0 +1,19 @@
+﻿meal_alias_id,meal_type_id,alias_name,alias_normalized,alias_type
+MA001,MEAL001,Sáng,sang,canonical
+MA002,MEAL001,bữa sáng,bua sang,synonym
+MA003,MEAL001,buổi sáng,buoi sang,synonym
+MA004,MEAL001,ăn sáng,an sang,synonym
+MA005,MEAL002,Trưa,trua,canonical
+MA006,MEAL002,bữa trưa,bua trua,synonym
+MA007,MEAL002,buổi trưa,buoi trua,synonym
+MA008,MEAL002,ăn trưa,an trua,synonym
+MA009,MEAL003,Tối,toi,canonical
+MA010,MEAL003,bữa tối,bua toi,synonym
+MA011,MEAL003,buổi tối,buoi toi,synonym
+MA012,MEAL003,ăn tối,an toi,synonym
+MA013,MEAL004,Bữa phụ,bua phu,canonical
+MA014,MEAL004,món phụ,mon phu,synonym
+MA015,MEAL004,bữa ăn phụ,bua an phu,synonym
+MA016,MEAL004,bữa nhẹ,bua nhe,synonym
+MA017,MEAL004,món ăn nhẹ,mon an nhe,synonym
+MA018,MEAL004,ăn nhẹ,an nhe,synonym

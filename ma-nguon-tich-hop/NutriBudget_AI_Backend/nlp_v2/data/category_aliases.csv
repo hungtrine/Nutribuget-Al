@@ -1,0 +1,20 @@
+﻿category_alias_id,category_id,alias_name,alias_normalized,alias_type
+CA001,CAT001,Bánh & Ăn sáng,banh & an sang,canonical
+CA002,CAT001,bánh và ăn sáng,banh va an sang,synonym
+CA003,CAT002,Bún / Phở / Mì,bun / pho / mi,canonical
+CA004,CAT002,bún phở mì,bun pho mi,synonym
+CA005,CAT003,Canh / Súp,canh / sup,canonical
+CA006,CAT003,canh súp,canh sup,synonym
+CA007,CAT004,Cơm / Xôi / Cháo,com / xoi / chao,canonical
+CA008,CAT004,cơm xôi cháo,com xoi chao,synonym
+CA009,CAT005,Món mặn / Đạm,mon man / dam,canonical
+CA010,CAT005,món mặn,mon man,synonym
+CA011,CAT006,Món xào,mon xao,canonical
+CA012,CAT006,đồ xào,do xao,synonym
+CA013,CAT007,Sữa & Chế phẩm,sua & che pham,canonical
+CA014,CAT007,sữa và chế phẩm,sua va che pham,synonym
+CA015,CAT007,chế phẩm từ sữa,che pham tu sua,synonym
+CA016,CAT007,sản phẩm từ sữa,san pham tu sua,synonym
+CA017,CAT008,Trái cây,trai cay,canonical
+CA018,CAT008,hoa quả,hoa qua,synonym
+CA019,CAT008,trái quả,trai qua,synonym

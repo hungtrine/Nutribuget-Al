@@ -1,0 +1,9 @@
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.6.1
+fastapi==0.141.1
+uvicorn==0.54.0
+httpx==0.28.1
+pytest==9.2.0
+joblib==1.6.0

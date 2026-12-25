@@ -1,0 +1,42 @@
+[
+  {
+    "id": "NB-0264",
+    "category_vi": "Câu lệnh tiếng Việt tự nhiên",
+    "kind": "chat",
+    "description": "Câu sinh viên: Muốn ăn 2.000 kcal với 5.000 đồng",
+    "status": "craving_not_found (branchE_craving)",
+    "note": "Expected intent=recommend, got=craving_not_found"
+  },
+  {
+    "id": "NB-0274",
+    "category_vi": "Câu lệnh tiếng Việt tự nhiên",
+    "kind": "chat",
+    "description": "Câu sinh viên: Tôi muốn ăn 1.800 kcal với ngân sách 80k",
+    "status": "craving_not_found (branchE_craving)",
+    "note": "Expected intent=recommend, got=craving_not_found"
+  },
+  {
+    "id": "NB-0386",
+    "category_vi": "Thay thế món và tối ưu lại",
+    "kind": "chat_sequence",
+    "description": "Multi-turn mutation: Tôi đang muốn ăn hủ tiếu xào hải sản -> muốn đổi bữa phụ từ sữa chua thành trái cây",
+    "status": "2 turns -> mutate_slot",
+    "note": "Slot snack not in category Trái cây"
+  },
+  {
+    "id": "NB-0398",
+    "category_vi": "Thay thế món và tối ưu lại",
+    "kind": "chat_sequence",
+    "description": "Multi-turn mutation: Thèm đùi gà rán -> đổi bữa phụ sang trái cây",
+    "status": "2 turns -> mutate_slot",
+    "note": "Slot snack not in category Trái cây"
+  },
+  {
+    "id": "NB-0450",
+    "category_vi": "Thích nghi theo lịch sử người dùng",
+    "kind": "chat_sequence",
+    "description": "Lập 2 ngày 100k rồi đổi bữa sáng ngày 2",
+    "status": "2 turns -> mutate_slot",
+    "note": "Expected 2 days, got 0"
+  }
+]

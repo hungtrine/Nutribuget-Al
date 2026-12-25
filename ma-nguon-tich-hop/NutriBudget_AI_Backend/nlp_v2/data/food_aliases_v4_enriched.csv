@@ -1,0 +1,203 @@
+﻿alias_id,food_id,alias_name,alias_normalized,alias_type,alias_source
+ALS0001,VPF-000250,Cháo trai,chao trai,canonical,Dataset V3
+ALS0002,VPF-000237,Cháo bầu dục,chao bau duc,canonical,Dataset V3
+ALS0003,VPF-000249,Cháo tim,chao tim,canonical,Dataset V3
+ALS0004,VPF-000353,Xôi gà,xoi ga,canonical,Dataset V3
+ALS0005,VPF-000004,Cơm rang thập cẩm,com rang thap cam,canonical,Dataset V3
+ALS0006,VPF-000251,Cháo vịt,chao vit,canonical,Dataset V3
+ALS0007,VPF-000012,"Cơm suất văn phòng (Thịt ba chỉ, đậu phụ)","com suat van phong (thit ba chi, dau phu)",canonical,Dataset V3
+ALS0008,VPF-000238,Cháo chim câu,chao chim cau,canonical,Dataset V3
+ALS0009,VPF-000243,Cháo gà,chao ga,canonical,Dataset V3
+ALS0010,VPF-000244,Cháo lòng,chao long,canonical,Dataset V3
+ALS0011,VPF-000245,Cháo lươn,chao luon,canonical,Dataset V3
+ALS0012,SFF-121064,Cơm bụi,com bui,canonical,Dataset V3
+ALS0013,SFF-211053,Cháo trai sườn,chao trai suon,canonical,Dataset V3
+ALS0014,SFF-211085,Bánh mì - xôi chảo,banh mi - xoi chao,canonical,Dataset V3
+ALS0015,SFF-213082,Cháo khoái,chao khoai,canonical,Dataset V3
+ALS0016,SFF-211023,Cháo ếch,chao ech,canonical,Dataset V3
+ALS0017,SFF-213021,Cháo lươn cay,chao luon cay,canonical,Dataset V3
+ALS0018,SFF-122003,Xôi trắng thịt trứng,xoi trang thit trung,canonical,Dataset V3
+ALS0019,SFF-121057,Cháo lòng lợn,chao long lon,canonical,Dataset V3
+ALS0020,SFF-122002,Xôi lạc vừng ruốc,xoi lac vung ruoc,canonical,Dataset V3
+ALS0021,SFF-121065,"Cơm suất (thịt, cá)","com suat (thit, ca)",canonical,Dataset V3
+ALS0022,SFF-123007,"Cơm bình dân (cá, thịt, tôm, đậu)","com binh dan (ca, thit, tom, dau)",canonical,Dataset V3
+ALS0023,SFF-123005,"Cơm bình dân (thịt gà, tôm, thịt lợn ba chỉ)","com binh dan (thit ga, tom, thit lon ba chi)",canonical,Dataset V3
+ALS0024,SFF-123004,"Cơm bình dân (cá nục, thịt ba chỉ)","com binh dan (ca nuc, thit ba chi)",canonical,Dataset V3
+ALS0025,SFF-112003,Cơm rang dưa bò,com rang dua bo,canonical,Dataset V3
+ALS0026,SFF-213034,"Cơm suất (sườn, đậu, chả lá lốt)","com suat (suon, dau, cha la lot)",canonical,Dataset V3
+ALS0027,SFF-113059,Xôi xéo thịt,xoi xeo thit,canonical,Dataset V3
+ALS0028,SFF-112024,Xôi xíu,xoi xiu,canonical,Dataset V3
+ALS0029,VPF-000010,"Cơm suất văn phòng (Thịt nạc vai, đậu phụ)","com suat van phong (thit nac vai, dau phu)",canonical,Dataset V3
+ALS0030,VPF-000013,Cơm sườn,com suon,canonical,Dataset V3
+ALS0031,VPF-000348,Xôi bánh khúc,xoi banh khuc,canonical,Dataset V3
+ALS0032,VPF-000361,Xôi trứng ốp la,xoi trung op la,canonical,Dataset V3
+ALS0033,SFF-213036,"Cơm suất (cá, trứng, thịt)","com suat (ca, trung, thit)",canonical,Dataset V3
+ALS0034,SFF-121067,"Cơm suất (trứng, thịt ba chỉ)","com suat (trung, thit ba chi)",canonical,Dataset V3
+ALS0035,VPF-000233,Bún riêu cua,bun rieu cua,canonical,Dataset V3
+ALS0036,VPF-000278,Phở gà bình dân,pho ga binh dan,canonical,Dataset V3
+ALS0037,VPF-000275,Phở bò xào,pho bo xao,canonical,Dataset V3
+ALS0038,VPF-000267,Mỳ vịt tiềm,my vit tiem,canonical,Dataset V3
+ALS0039,VPF-000255,Hủ tiếu nước,hu tieu nuoc,canonical,Dataset V3
+ALS0040,VPF-000266,"Mỳ vằn thắn, sủi cảo","my van than, sui cao",canonical,Dataset V3
+ALS0041,VPF-000263,Mỳ spaghetti thịt bò,my spaghetti thit bo,canonical,Dataset V3
+ALS0042,VPF-000262,Mỳ spaghetti hải sản,my spaghetti hai san,canonical,Dataset V3
+ALS0043,VPF-000261,Mỳ Quảng,my quang,canonical,Dataset V3
+ALS0044,VPF-000260,Miến ngan,mien ngan,canonical,Dataset V3
+ALS0045,VPF-000259,Miến lươn xào,mien luon xao,canonical,Dataset V3
+ALS0046,VPF-000258,Miến lươn nước,mien luon nuoc,canonical,Dataset V3
+ALS0047,VPF-000257,Miến gà,mien ga,canonical,Dataset V3
+ALS0048,VPF-000215,Bánh canh thịt gà,banh canh thit ga,canonical,Dataset V3
+ALS0049,VPF-000195,Bánh đa cuốn thập cẩm,banh da cuon thap cam,canonical,Dataset V3
+ALS0050,VPF-000230,Bún lòng lợn,bun long lon,canonical,Dataset V3
+ALS0051,VPF-000236,Bún vịt,bun vit,canonical,Dataset V3
+ALS0052,VPF-000277,Phở gà 24h,pho ga 24h,canonical,Dataset V3
+ALS0053,VPF-000256,Hủ tiếu xào hải sản,hu tieu xao hai san,canonical,Dataset V3
+ALS0054,VPF-000279,Phở xào tim cật,pho xao tim cat,canonical,Dataset V3
+ALS0055,VPF-000223,Bún chả,bun cha,canonical,Dataset V3
+ALS0056,VPF-000307,Bánh mỳ kẹp thập cẩm,banh my kep thap cam,canonical,Dataset V3
+ALS0057,VPF-000235,Bún thang,bun thang,canonical,Dataset V3
+ALS0058,VPF-000231,Bún nem,bun nem,canonical,Dataset V3
+ALS0059,VPF-000228,Bún đậu mắm tôm thịt chân giò,bun dau mam tom thit chan gio,canonical,Dataset V3
+ALS0060,VPF-000226,Bún dọc mùng thịt chân giò,bun doc mung thit chan gio,canonical,Dataset V3
+ALS0061,VPF-000224,Bún dọc mùng mọc,bun doc mung moc,canonical,Dataset V3
+ALS0062,VPF-000229,Bún giả cầy,bun gia cay,canonical,Dataset V3
+ALS0063,VPF-000220,Bún bò Nam Bộ,bun bo nam bo,canonical,Dataset V3
+ALS0064,VPF-000271,Phở bò sốt vang,pho bo sot vang,canonical,Dataset V3
+ALS0065,VPF-000310,Bánh mỳ pate,banh my pate,canonical,Dataset V3
+ALS0066,VPF-000219,Bún bò giò heo (Huế),bun bo gio heo (hue),canonical,Dataset V3
+ALS0067,VPF-000312,Bánh mỳ sốt vang,banh my sot vang,canonical,Dataset V3
+ALS0068,VPF-000216,Bánh canh thịt heo,banh canh thit heo,canonical,Dataset V3
+ALS0069,VPF-000217,Bánh đa nấu thịt,banh da nau thit,canonical,Dataset V3
+ALS0070,VPF-000293,Bánh cuốn thịt,banh cuon thit,canonical,Dataset V3
+ALS0071,VPF-000126,Đùi gà rán,dui ga ran,canonical,Dataset V3
+ALS0072,VPF-000210,Nộm hoa chuối thịt gà,nom hoa chuoi thit ga,canonical,Dataset V3
+ALS0073,VPF-000434,Thịt bò hộp,thit bo hop,canonical,Dataset V3
+ALS0074,VPF-000449,Khoai lang luộc,khoai lang luoc,canonical,Dataset V3
+ALS0075,VPF-000438,Chả mực,cha muc,canonical,Dataset V3
+ALS0076,VPF-000333,Bánh rán mặn,banh ran man,canonical,Dataset V3
+ALS0077,VPF-000102,Bò nướng,bo nuong,canonical,Dataset V3
+ALS0078,VPF-000103,Cá trê nướng,ca tre nuong,canonical,Dataset V3
+ALS0079,VPF-000104,Chim câu nướng,chim cau nuong,canonical,Dataset V3
+ALS0080,VPF-000106,Sò huyết nướng mỡ hành,so huyet nuong mo hanh,canonical,Dataset V3
+ALS0081,VPF-000107,Thịt lợn ba chỉ quay,thit lon ba chi quay,canonical,Dataset V3
+ALS0082,VPF-000110,Tôm nướng,tom nuong,canonical,Dataset V3
+ALS0083,VPF-000099,Tim lợn luộc,tim lon luoc,canonical,Dataset V3
+ALS0084,VPF-000131,Mực ống nhồi thịt chiên bơ,muc ong nhoi thit chien bo,canonical,Dataset V3
+ALS0085,VPF-000048,Đậu phụ kho nấm,dau phu kho nam,canonical,Dataset V3
+ALS0086,VPF-000196,Bò cuốn lá cải,bo cuon la cai,canonical,Dataset V3
+ALS0087,VPF-000208,Nem lụi,nem lui,canonical,Dataset V3
+ALS0088,VPF-000051,Lươn om chuối đậu,luon om chuoi dau,canonical,Dataset V3
+ALS0089,VPF-000049,Đậu phụ kho thịt,dau phu kho thit,canonical,Dataset V3
+ALS0090,VPF-000050,Gà Tần thuốc bắc,ga tan thuoc bac,canonical,Dataset V3
+ALS0091,VPF-000042,Cá Ngừ kho dứa,ca ngu kho dua,canonical,Dataset V3
+ALS0092,VPF-000203,Gỏi ngó sen,goi ngo sen,canonical,Dataset V3
+ALS0093,VPF-000054,Thịt bò sốt vang,thit bo sot vang,canonical,Dataset V3
+ALS0094,VPF-000055,Thịt chân giò nấu đông,thit chan gio nau dong,canonical,Dataset V3
+ALS0095,VPF-000082,Ốc nhồi hấp,oc nhoi hap,canonical,Dataset V3
+ALS0096,VPF-000137,Thịt ếch tẩm bột chiên,thit ech tam bot chien,canonical,Dataset V3
+ALS0097,VPF-000101,Bê nướng,be nuong,canonical,Dataset V3
+ALS0098,VPF-000136,Thịt bò bít tết khoai tây chiên,thit bo bit tet khoai tay chien,canonical,Dataset V3
+ALS0099,VPF-000134,Ngô chiên,ngo chien,canonical,Dataset V3
+ALS0100,VPF-000132,Mực trứng chiên,muc trung chien,canonical,Dataset V3
+ALS0101,VPF-000123,Đậu phụ nhồi thịt sốt cà chua,dau phu nhoi thit sot ca chua,canonical,Dataset V3
+ALS0102,VPF-000120,Cánh gà tẩm bột rán,canh ga tam bot ran,canonical,Dataset V3
+ALS0103,VPF-000109,Thịt lợn xiên nướng,thit lon xien nuong,canonical,Dataset V3
+ALS0104,SFF-113072,Hamburger Bò,hamburger bo,canonical,Dataset V3
+ALS0105,HAN-113053,Bánh cuốn,banh cuon,canonical,Dataset V3
+ALS0106,HAN-122030,Bánh giò,banh gio,canonical,Dataset V3
+ALS0107,HAN-111002,Bánh cuốn nóng,banh cuon nong,canonical,Dataset V3
+ALS0108,VPF-000336,Bánh xèo,banh xeo,canonical,Dataset V3
+ALS0109,SFF-123047,Bánh crepe mặn,banh crepe man,canonical,Dataset V3
+ALS0110,SFF-123048,Bánh crepe ngọt,banh crepe ngot,canonical,Dataset V3
+ALS0111,SFF-122058,Bánh crepe socola chuối,banh crepe socola chuoi,canonical,Dataset V3
+ALS0112,SFF-122057,Bánh crepe xúc xích,banh crepe xuc xich,canonical,Dataset V3
+ALS0113,HAN-122040,Bánh nếp,banh nep,canonical,Dataset V3
+ALS0114,HAN-122052,Bánh tẻ,banh te,canonical,Dataset V3
+ALS0115,HAP-211054,Bánh bèo,banh beo,canonical,Dataset V3
+ALS0116,HAP-211002,Bánh đúc tàu,banh duc tau,canonical,Dataset V3
+ALS0117,HAP-223022,Bánh dày giò,banh day gio,canonical,Dataset V3
+ALS0118,HAN-113026,Bánh trôi,banh troi,canonical,Dataset V3
+ALS0119,HAN-113099,Bánh trôi tàu,banh troi tau,canonical,Dataset V3
+ALS0120,HAN-112053,Bánh bột lọc,banh bot loc,canonical,Dataset V3
+ALS0121,VPF-000289,Bánh chay,banh chay,canonical,Dataset V3
+ALS0122,HAN-122039,Bánh dày ngọt,banh day ngot,canonical,Dataset V3
+ALS0123,SFF-121020,Bánh ngô,banh ngo,canonical,Dataset V3
+ALS0124,HAN-122038,Bánh dày,banh day,canonical,Dataset V3
+ALS0125,VPF-000253,Súp nấm gà,sup nam ga,canonical,Dataset V3
+ALS0126,VPF-000025,Canh cải xanh thịt nạc,canh cai xanh thit nac,canonical,Dataset V3
+ALS0127,VPF-000284,Lẩu hải sản,lau hai san,canonical,Dataset V3
+ALS0128,VPF-000020,Canh bí đỏ thịt nạt,canh bi do thit nat,canonical,Dataset V3
+ALS0129,VPF-000022,Canh cá mè nấu chuối,canh ca me nau chuoi,canonical,Dataset V3
+ALS0130,VPF-000024,Canh cà tím nấu bung,canh ca tim nau bung,canonical,Dataset V3
+ALS0131,VPF-000018,Canh bầu nấu tôm,canh bau nau tom,canonical,Dataset V3
+ALS0132,VPF-000027,"Canh đậu, thịt, cà chua","canh dau, thit, ca chua",canonical,Dataset V3
+ALS0133,VPF-000029,"Canh đu đủ xanh, thịt nạc","canh du du xanh, thit nac",canonical,Dataset V3
+ALS0134,VPF-000033,Canh rau ngót nấu thịt,canh rau ngot nau thit,canonical,Dataset V3
+ALS0135,VPF-000037,Canh trai nấu chua,canh trai nau chua,canonical,Dataset V3
+ALS0136,VPF-000026,Canh chân giò nấu măng,canh chan gio nau mang,canonical,Dataset V3
+ALS0137,VPF-000028,Canh đậu trắng nấu xương lợn,canh dau trang nau xuong lon,canonical,Dataset V3
+ALS0138,VPF-000030,"Canh khoai sọ nấu xương, rau rút","canh khoai so nau xuong, rau rut",canonical,Dataset V3
+ALS0139,VPF-000036,"Canh sườn khoai tây, cà rốt","canh suon khoai tay, ca rot",canonical,Dataset V3
+ALS0140,SFF-213009,Sữa chua chân trâu,sua chua chan trau,canonical,Dataset V3
+ALS0141,SFF-113031,Sữa chua thạch lá nếp,sua chua thach la nep,canonical,Dataset V3
+ALS0142,VPF-000386,Sữa chua có đường Ba Vì,sua chua co duong ba vi,canonical,Dataset V3
+ALS0143,SFF-112039,Sữa chua trân châu,sua chua tran chau,canonical,Dataset V3
+ALS0144,VPF-000372,Sữa chua mít,sua chua mit,canonical,Dataset V3
+ALS0145,SFF-112046,"Sữa chua nếp cẩm, mít, caramen","sua chua nep cam, mit, caramen",canonical,Dataset V3
+ALS0146,SFF-112041,Sữa chua nếp cẩm,sua chua nep cam,canonical,Dataset V3
+ALS0147,VPF-000384,Sữa bột tách béo,sua bot tach beo,canonical,Dataset V3
+ALS0148,SFF-211035,Sữa chua uống lá nếp,sua chua uong la nep,canonical,Dataset V3
+ALS0149,SFF-213062,Sữa chua kem,sua chua kem,canonical,Dataset V3
+ALS0150,SFF-213063,Kem sữa chua trân châu,kem sua chua tran chau,canonical,Dataset V3
+ALS0151,SFF-213008,Sữa chua gạo tím,sua chua gao tim,canonical,Dataset V3
+ALS0152,SFF-112042,Sữa tươi trân châu,sua tuoi tran chau,canonical,Dataset V3
+ALS0153,SFF-112040,Sữa chua đậu xanh rau má,sua chua dau xanh rau ma,canonical,Dataset V3
+ALS0154,VPF-000191,Thịt chim câu xào răm,thit chim cau xao ram,canonical,Dataset V3
+ALS0155,VPF-000186,Thịt bò xào hoa thiên lý,thit bo xao hoa thien ly,canonical,Dataset V3
+ALS0156,VPF-000168,Mực xào thập cẩm,muc xao thap cam,canonical,Dataset V3
+ALS0157,VPF-000167,Mực xào dứa,muc xao dua,canonical,Dataset V3
+ALS0158,VPF-000161,Gan xào giá,gan xao gia,canonical,Dataset V3
+ALS0159,VPF-000160,Ếch xào măng,ech xao mang,canonical,Dataset V3
+ALS0160,VPF-000158,Củ cải xào trứng,cu cai xao trung,canonical,Dataset V3
+ALS0161,VPF-000188,Thịt bò xào măng,thit bo xao mang,canonical,Dataset V3
+ALS0162,VPF-000185,"Thịt bò xào hành tây, cà chua","thit bo xao hanh tay, ca chua",canonical,Dataset V3
+ALS0163,VPF-000183,Thịt bò xào dứa,thit bo xao dua,canonical,Dataset V3
+ALS0164,VPF-000194,Tim bầu dục xào cần tỏi,tim bau duc xao can toi,canonical,Dataset V3
+ALS0165,VPF-000192,Thịt trâu xào rau muống,thit trau xao rau muong,canonical,Dataset V3
+ALS0166,VPF-000190,Thịt bò xào su su,thit bo xao su su,canonical,Dataset V3
+ALS0167,VPF-000189,Thịt bò xào nấm,thit bo xao nam,canonical,Dataset V3
+ALS0168,VPF-000406,Đào,dao,canonical,Dataset V3
+ALS0169,VPF-000401,Chuối tiêu,chuoi tieu,canonical,Dataset V3
+ALS0170,VPF-000410,Lê,le,canonical,Dataset V3
+ALS0171,VPF-000418,Quả bơ vỏ xanh,qua bo vo xanh,canonical,Dataset V3
+ALS0172,VPF-000419,Quả kiwi,qua kiwi,canonical,Dataset V3
+ALS0173,VPF-000421,Sầu riêng,sau rieng,canonical,Dataset V3
+ALS0174,VPF-000422,Táo ta,tao ta,canonical,Dataset V3
+ALS0175,VPF-000400,Chuối tây,chuoi tay,canonical,Dataset V3
+ALS0176,VPF-000427,Xoài,xoai,canonical,Dataset V3
+ALS0177,VPF-000429,Mít khô,mit kho,canonical,Dataset V3
+ALS0178,VPF-000255,hủ tíu nước,hu tiu nuoc,spelling_variant,Rule-based
+ALS0179,VPF-000256,hủ tíu xào hải sản,hu tiu xao hai san,spelling_variant,Rule-based
+ALS0180,VPF-000418,bơ vỏ xanh,bo vo xanh,fruit_prefix_variant,Rule-based
+ALS0181,VPF-000419,kiwi,kiwi,fruit_prefix_variant,Rule-based
+ALS0182,VPF-000013,cơm tấm,com tam,student_synonym,Curated_NLU_V3
+ALS0183,VPF-000013,cơm sườn bì chả,com suon bi cha,student_synonym,Curated_NLU_V3
+ALS0184,VPF-000310,bánh mì pate,banh mi pate,spelling_variant,Curated_NLU_V3
+ALS0185,VPF-000312,bánh mì sốt vang,banh mi sot vang,spelling_variant,Curated_NLU_V3
+ALS0186,VPF-000307,bánh mì kẹp thập cẩm,banh mi kep thap cam,spelling_variant,Curated_NLU_V3
+ALS0187,VPF-000307,bánh mì kẹp,banh mi kep,student_synonym,Curated_NLU_V3
+ALS0188,VPF-000261,mì quảng,mi quang,spelling_variant,Curated_NLU_V3
+ALS0189,VPF-000267,mì vịt tiềm,mi vit tiem,spelling_variant,Curated_NLU_V3
+ALS0190,VPF-000266,mì vằn thắn,mi van than,student_synonym,Curated_NLU_V3
+ALS0191,VPF-000263,mì ý thịt bò,mi y thit bo,student_synonym,Curated_NLU_V3
+ALS0192,VPF-000263,spaghetti thịt bò,spaghetti thit bo,student_synonym,Curated_NLU_V3
+ALS0193,VPF-000262,mì ý hải sản,mi y hai san,student_synonym,Curated_NLU_V3
+ALS0194,VPF-000219,bún bò huế,bun bo hue,student_synonym,Curated_NLU_V3
+ALS0195,VPF-000278,phở gà,pho ga,student_synonym,Curated_NLU_V3
+ALS0196,VPF-000233,bún riêu,bun rieu,student_synonym,Curated_NLU_V3
+ALS0197,VPF-000361,trứng ốp la,trung op la,student_synonym,Curated_NLU_V3
+ALS0198,VPF-000048,đậu hũ kho nấm,dau hu kho nam,student_synonym,Curated_NLU_V3
+ALS0199,VPF-000049,đậu hũ kho thịt,dau hu kho thit,student_synonym,Curated_NLU_V3
+ALS0200,VPF-000284,lẩu,lau,student_synonym,Curated_NLU_V3
+ALS0201,VPF-000401,chuối,chuoi,student_synonym,Curated_NLU_V3
+ALS0202,VPF-000422,táo,tao,student_synonym,Curated_NLU_V3

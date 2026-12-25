@@ -1,0 +1,849 @@
+[
+    {
+        "scenario_id": "CONV_01",
+        "group": "meal_substitution",
+        "messages": [
+            "Lên thực đơn hôm nay với 90k",
+            "Bữa sáng mình muốn đổi món khác"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "breakfast"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_02",
+        "group": "meal_substitution",
+        "messages": [
+            "Xếp giúp mình các bữa trong 100 nghìn",
+            "Món trưa không hợp khẩu vị, đổi giúp nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "lunch"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_03",
+        "group": "meal_substitution",
+        "messages": [
+            "Gợi ý menu hôm nay tầm 80k",
+            "Tối ăn món khác đi, sáng với trưa giữ nguyên"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "dinner"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_04",
+        "group": "meal_substitution",
+        "messages": [
+            "Lập thực đơn cả ngày với 100k, gồm 3 bữa chính và 1 bữa phụ",
+            "Sửa riêng món bữa phụ thôi nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "snack"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_05",
+        "group": "meal_substitution",
+        "messages": [
+            "Lên menu trong 95k giúp tui",
+            "doi mon bua trua di",
+            "Món sáng cũng đổi luôn nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "lunch"
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "breakfast"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_06",
+        "group": "preference_substitution",
+        "messages": [
+            "Tạo thực đơn hôm nay khoảng 100k, gồm 3 bữa chính và 1 bữa phụ",
+            "Bữa phụ mình muốn ăn trái cây thay vì món đó"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_to_category",
+                "meal": "snack",
+                "category": "Trái cây"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_07",
+        "group": "preference_substitution",
+        "messages": [
+            "Hôm nay có 95k, lên menu giúp tui",
+            "Sáng mình muốn đổi sang xôi gà"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_to_food",
+                "meal": "breakfast",
+                "food_id": "VPF-000353"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_08",
+        "group": "preference_substitution",
+        "messages": [
+            "Cho mình thực đơn 100 nghìn",
+            "Món trưa không thích lắm, đổi sang mì Quảng nhé"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_to_food",
+                "meal": "lunch",
+                "food_id": "VPF-000261"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_09",
+        "group": "preference_substitution",
+        "messages": [
+            "Gợi ý thực đơn trong 90k",
+            "Bữa tối mình muốn ăn đậu hũ kho nấm thay món cũ"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_to_food",
+                "meal": "dinner",
+                "food_id": "VPF-000048"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_10",
+        "group": "preference_substitution",
+        "messages": [
+            "Xếp giúp mình menu với 100k",
+            "Bữa sáng đổi sang món thuộc nhóm bún phở mì được không"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_to_category",
+                "meal": "breakfast",
+                "category": "Bún / Phở / Mì"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_11",
+        "group": "context_reference",
+        "messages": [
+            "Lên menu hôm nay với 90k",
+            "Món đó đổi giúp mình đi"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "clarify"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_12",
+        "group": "context_reference",
+        "messages": [
+            "Tạo thực đơn với 100k",
+            "Món {lunch_food} không hợp khẩu vị, đổi giúp tui"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "lunch"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_13",
+        "group": "context_reference",
+        "messages": [
+            "Gợi ý thực đơn hôm nay 85k",
+            "Mình muốn đổi món khác",
+            "Bữa sáng ấy"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "clarify"
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "breakfast"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_14",
+        "group": "context_reference",
+        "messages": [
+            "Lên thực đơn khoảng 100 nghìn",
+            "Bữa tối có món gì vậy?",
+            "Đổi món đó giúp mình nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "dinner"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_15",
+        "group": "context_reference",
+        "messages": [
+            "Cho tui thực đơn trong 100k, gồm 3 bữa chính và 1 bữa phụ",
+            "Bữa phụ là món gì thế?",
+            "Đổi món đó thành trái cây được không?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 3,
+                "type": "swap_to_category",
+                "meal": "snack",
+                "category": "Trái cây"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_16",
+        "group": "budget_adjustment",
+        "messages": [
+            "Tạo menu hôm nay với 100k",
+            "Thôi giảm ngân sách xuống 70k nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 70000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_17",
+        "group": "budget_adjustment",
+        "messages": [
+            "Lên thực đơn với 80 nghìn",
+            "Tui muốn nâng lên 120k"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 120000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_18",
+        "group": "budget_adjustment",
+        "messages": [
+            "Cho mình menu khoảng 90k",
+            "Nay chỉ có 7 chục thôi, tính lại giúp"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 70000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_19",
+        "group": "budget_adjustment",
+        "messages": [
+            "Goi y thuc don voi 100k",
+            "doi ngan sach thanh 85 ngan nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 85000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_20",
+        "group": "budget_adjustment",
+        "messages": [
+            "Lên thực đơn với 100 nghìn",
+            "Giảm xuống 80 nghìn nhé",
+            "À thôi, 90k đi"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 80000
+            },
+            {
+                "turn": 3,
+                "type": "budget_update",
+                "budget": 90000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_21",
+        "group": "consumption_replanning",
+        "messages": [
+            "Lên thực đơn cả ngày với 100k",
+            "Sáng nay mình đã ăn xôi gà rồi, tính lại các bữa sau"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "consumed",
+                "meal": "breakfast",
+                "food_id": "VPF-000353"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_22",
+        "group": "consumption_replanning",
+        "messages": [
+            "Cho mình thực đơn 90k",
+            "Trưa mình ăn cơm sườn mất 30k rồi, tính lại giúp"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "consumed",
+                "meal": "lunch",
+                "food_id": "VPF-000013",
+                "spent": 30000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_23",
+        "group": "consumption_replanning",
+        "messages": [
+            "Tạo menu hôm nay 100 nghìn",
+            "Sáng mình đã ăn cháo trai",
+            "Trưa mình ăn cơm sườn rồi, cập nhật lại nhé"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "consumed",
+                "meal": "breakfast",
+                "food_name": "Cháo trai"
+            },
+            {
+                "turn": 3,
+                "type": "consumed",
+                "meal": "lunch",
+                "food_id": "VPF-000013",
+                "preserve_consumed": [
+                    "breakfast"
+                ]
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_24",
+        "group": "consumption_replanning",
+        "messages": [
+            "Xếp thực đơn trong 90k cho mình",
+            "Mình vừa ăn {lunch_food} ở bữa trưa, tính lại menu"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "consumed",
+                "meal": "lunch",
+                "food_name": "{lunch_food}"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_25",
+        "group": "consumption_replanning",
+        "messages": [
+            "Lên thực đơn hôm nay 80k",
+            "Mình vừa ăn ở ngoài rồi, tính lại giúp"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "clarify"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_26",
+        "group": "negation_cancellation",
+        "messages": [
+            "Chào bạn",
+            "Khoan nha, đừng tạo menu cho mình vội"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_27",
+        "group": "negation_cancellation",
+        "messages": [
+            "Tạo thực đơn 90k",
+            "Món tối cứ để vậy, mình chưa muốn đổi"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_28",
+        "group": "negation_cancellation",
+        "messages": [
+            "Gợi ý thực đơn với 100k",
+            "Không cần tính lại đâu, menu này ổn rồi"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_29",
+        "group": "negation_cancellation",
+        "messages": [
+            "Lên menu hôm nay 85k",
+            "khong doi mon bua sang nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_30",
+        "group": "negation_cancellation",
+        "messages": [
+            "Cho mình thực đơn trong 90k",
+            "Mình muốn đổi món khác",
+            "Thôi khỏi, giữ menu hiện tại đi"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "clarify"
+            },
+            {
+                "turn": 3,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_31",
+        "group": "information_conversation",
+        "messages": [
+            "Chào bạn nha",
+            "Bạn có thể giúp mình những việc gì?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_32",
+        "group": "information_conversation",
+        "messages": [
+            "Xin chào",
+            "Một phần xôi gà giá bao nhiêu vậy?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 2,
+                "type": "food_information",
+                "food_id": "VPF-000353",
+                "field": "price"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_33",
+        "group": "information_conversation",
+        "messages": [
+            "Lên thực đơn với 90k",
+            "Mình muốn xem thông tin món {lunch_food}"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "food_information",
+                "food_name": "{lunch_food}",
+                "field": "general"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_34",
+        "group": "information_conversation",
+        "messages": [
+            "Cho mình menu hôm nay 100k",
+            "Món {lunch_food} có chứa đậu phộng không?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "allergen_information",
+                "food_name": "{lunch_food}",
+                "allergen": "đậu phộng"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_35",
+        "group": "information_conversation",
+        "messages": [
+            "Tạo thực đơn trong 85k",
+            "Cảm ơn bạn nha",
+            "Bạn biết lập trình Python không?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 3,
+                "type": "no_mutation"
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_36",
+        "group": "session_consistency",
+        "messages": [
+            "Tạo thực đơn hôm nay 95k",
+            "Cảm ơn nha",
+            "À đổi món bữa trưa giúp mình"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "no_mutation"
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "lunch",
+                "budget": 95000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_37",
+        "group": "session_consistency",
+        "messages": [
+            "Lên thực đơn trong 100k",
+            "Giảm ngân sách xuống 80k",
+            "Đổi món tối đi, các bữa khác giữ nguyên"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_update",
+                "budget": 80000
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "dinner",
+                "budget": 80000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_38",
+        "group": "session_consistency",
+        "messages": [
+            "Lập thực đơn hôm nay 100k",
+            "Sáng mình đã ăn xôi gà rồi, cập nhật giúp",
+            "Bữa tối đổi món khác nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "consumed",
+                "meal": "breakfast",
+                "food_id": "VPF-000353"
+            },
+            {
+                "turn": 3,
+                "type": "swap_meal",
+                "meal": "dinner",
+                "preserve_consumed": [
+                    "breakfast"
+                ]
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_39",
+        "group": "session_consistency",
+        "messages": [
+            "Cho mình thực đơn với 85k",
+            "Ngân sách hôm nay của mình là bao nhiêu ấy nhỉ?"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "budget_information",
+                "budget": 85000
+            }
+        ]
+    },
+    {
+        "scenario_id": "CONV_40",
+        "group": "session_consistency",
+        "messages": [
+            "Xếp menu cho tui khoảng 100 nghìn, gồm 3 bữa chính và 1 bữa phụ",
+            "Không thích món trưa lắm, đổi đi",
+            "Bữa phụ muốn ăn trái cây cơ",
+            "Vậy được rồi, giữ thực đơn này nha"
+        ],
+        "checks": [
+            {
+                "turn": 1,
+                "type": "menu_created"
+            },
+            {
+                "turn": 2,
+                "type": "swap_meal",
+                "meal": "lunch"
+            },
+            {
+                "turn": 3,
+                "type": "swap_to_category",
+                "meal": "snack",
+                "category": "Trái cây"
+            },
+            {
+                "turn": 4,
+                "type": "no_mutation"
+            }
+        ]
+    }
+]

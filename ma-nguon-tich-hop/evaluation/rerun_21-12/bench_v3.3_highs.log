@@ -1,0 +1,39 @@
+========================================================================
+NUTRIBUDGET-BENCH 500 EVALUATION COMPLETE (195.45s | Solver: SciPy-HiGHS)
+========================================================================
+  Overall Pass Rate (500 cases)   : 495/500 (99.0%)
+  Constraint Satisfaction Rate    : 100.0%
+  Budget Violation Rate           : 0.0%
+  Mean Kcal Deviation             : 2.16%
+  Intent Accuracy (130 chat)      : 98.46%
+  Entity Extraction F1            : 100.0% (P=100.0%, R=100.0%)
+  Infeasibility/Conflict Detection: 98.46%
+  Safety Guardrail Pass Rate      : 100.0%
+  Multi-turn State Retention      : 85.0%
+  Hallucination Rate              : 0.0%
+  Latency Mean / P95              : 225.07 ms / 600.94 ms
+  API Cost / 1,000 requests       : $0.0000
+
+--- MODEL COMPARISON ---
+  Greedy Heuristic Baseline                  | CSR=  0.00% | BudgetViol= 9.52% | AllergenViol= 8.57% | P95=   8.4ms
+  Standard MILP V1 (Cost-Only)               | CSR= 24.91% | BudgetViol= 0.00% | AllergenViol= 8.87% | P95= 381.5ms
+  Adaptive MILP V3.2 (Engine Only)           | CSR=100.00% | BudgetViol= 0.00% | AllergenViol= 0.00% | P95= 576.2ms
+  NutriBudget AI Hybrid V3.2 (Full 5-Tier)   | CSR=100.00% | BudgetViol= 0.00% | AllergenViol= 0.00% | P95= 600.9ms
+
+--- CATEGORY BREAKDOWN ---
+  Ngân sách thấp, trung bình, cao        |  50/ 50 (100.00%) | P95= 827.6ms
+  Mục tiêu dinh dưỡng khác nhau          |  50/ 50 (100.00%) | P95= 484.4ms
+  Khẩu vị và món ăn yêu thích            |  50/ 50 (100.00%) | P95= 515.4ms
+  Dị ứng và hạn chế thực phẩm            |  50/ 50 (100.00%) | P95= 291.1ms
+  Câu lệnh tiếng Việt tự nhiên           |  98/100 ( 98.00%) | P95= 802.5ms
+  Yêu cầu mâu thuẫn, vô nghiệm           |  50/ 50 (100.00%) | P95= 607.5ms
+  Thay thế món và tối ưu lại             |  48/ 50 ( 96.00%) | P95= 787.6ms
+  Thích nghi theo lịch sử người dùng     |  49/ 50 ( 98.00%) | P95= 672.5ms
+  Dữ liệu thiếu, sai hoặc bất thường     |  50/ 50 (100.00%) | P95= 249.8ms
+
+--- FAILED/EDGE CASES (5) ---
+  [NB-0264] Câu sinh viên: Muốn ăn 2.000 kcal với 5.000 đồng -> craving_not_found (branchE_craving) | Expected intent=recommend, got=craving_not_found
+  [NB-0274] Câu sinh viên: Tôi muốn ăn 1.800 kcal với ngân sách 80k -> craving_not_found (branchE_craving) | Expected intent=recommend, got=craving_not_found
+  [NB-0386] Multi-turn mutation: Tôi đang muốn ăn hủ tiếu xào hải sản -> muốn đổi bữa phụ từ sữa chua thành trái cây -> 2 turns -> mutate_slot | Slot snack not in category Trái cây
+  [NB-0398] Multi-turn mutation: Thèm đùi gà rán -> đổi bữa phụ sang trái cây -> 2 turns -> mutate_slot | Slot snack not in category Trái cây
+  [NB-0450] Lập 2 ngày 100k rồi đổi bữa sáng ngày 2 -> 2 turns -> mutate_slot | Expected 2 days, got 0

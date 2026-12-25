@@ -1,0 +1,36 @@
+========================================================================
+NUTRIBUDGET-BENCH 500 EVALUATION COMPLETE (182.99s | Solver: PuLP-CBC)
+========================================================================
+  Overall Pass Rate (500 cases)   : 498/500 (99.6%)
+  Constraint Satisfaction Rate    : 100.0%
+  Budget Violation Rate           : 0.0%
+  Mean Kcal Deviation             : 2.02%
+  Intent Accuracy (130 chat)      : 98.46%
+  Entity Extraction F1            : 100.0% (P=100.0%, R=100.0%)
+  Infeasibility/Conflict Detection: 98.46%
+  Safety Guardrail Pass Rate      : 100.0%
+  Multi-turn State Retention      : 100.0%
+  Hallucination Rate              : 0.0%
+  Latency Mean / P95              : 204.04 ms / 611.57 ms
+  API Cost / 1,000 requests       : $0.0000
+
+--- MODEL COMPARISON ---
+  Greedy Heuristic Baseline                  | CSR=  0.00% | BudgetViol= 9.52% | AllergenViol= 8.57% | P95=   9.1ms
+  Standard MILP V1 (Cost-Only)               | CSR= 73.38% | BudgetViol= 0.00% | AllergenViol= 9.56% | P95= 406.3ms
+  Adaptive MILP V3.2 (Engine Only)           | CSR=100.00% | BudgetViol= 0.00% | AllergenViol= 0.00% | P95= 595.1ms
+  NutriBudget AI Hybrid V3.2 (Full 5-Tier)   | CSR=100.00% | BudgetViol= 0.00% | AllergenViol= 0.00% | P95= 611.6ms
+
+--- CATEGORY BREAKDOWN ---
+  Ngân sách thấp, trung bình, cao        |  50/ 50 (100.00%) | P95= 823.4ms
+  Mục tiêu dinh dưỡng khác nhau          |  50/ 50 (100.00%) | P95= 399.1ms
+  Khẩu vị và món ăn yêu thích            |  50/ 50 (100.00%) | P95= 360.4ms
+  Dị ứng và hạn chế thực phẩm            |  50/ 50 (100.00%) | P95= 555.5ms
+  Câu lệnh tiếng Việt tự nhiên           |  98/100 ( 98.00%) | P95= 882.5ms
+  Yêu cầu mâu thuẫn, vô nghiệm           |  50/ 50 (100.00%) | P95= 751.9ms
+  Thay thế món và tối ưu lại             |  50/ 50 (100.00%) | P95= 750.6ms
+  Thích nghi theo lịch sử người dùng     |  50/ 50 (100.00%) | P95= 344.6ms
+  Dữ liệu thiếu, sai hoặc bất thường     |  50/ 50 (100.00%) | P95= 291.9ms
+
+--- FAILED/EDGE CASES (2) ---
+  [NB-0264] Câu sinh viên: Muốn ăn 2.000 kcal với 5.000 đồng -> craving_not_found (branchE_craving) | Expected intent=recommend, got=craving_not_found
+  [NB-0274] Câu sinh viên: Tôi muốn ăn 1.800 kcal với ngân sách 80k -> craving_not_found (branchE_craving) | Expected intent=recommend, got=craving_not_found

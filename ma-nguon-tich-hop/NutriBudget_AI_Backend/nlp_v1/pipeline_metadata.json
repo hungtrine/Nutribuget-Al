@@ -1,0 +1,20 @@
+{
+    "pipeline_version": "1.0",
+    "contract_version": "V1.0",
+    "database_version": "V4",
+    "intent_model": "SVM_Char_V2 + Rule-based",
+    "intent_labels": [
+        "recommend",
+        "craving",
+        "substitute",
+        "replan",
+        "other"
+    ],
+    "food_catalog_size": 177,
+    "python_version": "3.13.18",
+    "sklearn_version": "1.6.1",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0",
+    "module_verification_cases": 37,
+    "deployment_status": "integration_candidate"
+}

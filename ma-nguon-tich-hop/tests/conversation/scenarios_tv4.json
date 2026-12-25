@@ -1,0 +1,451 @@
+[
+ {
+  "id": "TV4_01",
+  "turns": [
+   {
+    "message": "Lên thực đơn 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Trưa nay ăn món khác được không",
+    "expect": [
+     "swap:lunch"
+    ]
+   },
+   {
+    "message": "ok cảm ơn",
+    "expect": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_02",
+  "turns": [
+   {
+    "message": "Cho tui cái menu 85 nghìn",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Đổi giùm món",
+    "expect": [
+     "clarify"
+    ]
+   },
+   {
+    "message": "bữa trưa nha",
+    "expect": [
+     "swap:lunch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_03",
+  "turns": [
+   {
+    "message": "Gợi ý thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Sửa bữa tối giúp mình, trưa để nguyên",
+    "expect": [
+     "swap:dinner"
+    ]
+   },
+   {
+    "message": "giảm còn 80k đi",
+    "expect": [
+     "budget:80000"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_04",
+  "turns": [
+   {
+    "message": "Lập menu 95k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Bữa trưa là món gì vậy",
+    "expect": [
+     "keep"
+    ]
+   },
+   {
+    "message": "đổi cái đó đi",
+    "expect": [
+     "swap:lunch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_05",
+  "turns": [
+   {
+    "message": "Tạo thực đơn 100k có bữa phụ",
+    "expect": [
+     "menu_snack"
+    ]
+   },
+   {
+    "message": "Bữa phụ thèm sữa chua hơn",
+    "expect": [
+     "swap:snack"
+    ]
+   },
+   {
+    "message": "Để vậy đi, khỏi đổi nữa",
+    "expect": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_06",
+  "turns": [
+   {
+    "message": "len thuc don 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "bua toi co mon gi vay",
+    "expect": [
+     "keep"
+    ]
+   },
+   {
+    "message": "doi mon do giup minh",
+    "expect": [
+     "swap:dinner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_07",
+  "turns": [
+   {
+    "message": "Lên thực đơn 80k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Tăng ngân sách lên 110k giúp mình",
+    "expect": [
+     "budget:110000"
+    ]
+   },
+   {
+    "message": "Ngân sách giờ là bao nhiêu?",
+    "expect": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_08",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Sáng mình ăn phở gà 24h rồi",
+    "expect": [
+     "eaten:breakfast"
+    ]
+   },
+   {
+    "message": "Trưa lỡ ăn cơm sườn hết 40k, tính lại giúp",
+    "expect": [
+     "eaten:breakfast,lunch"
+    ]
+   },
+   {
+    "message": "Tối đổi món khác đi",
+    "expect": [
+     "needs_budget",
+     "eaten:breakfast,lunch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_09",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Mình mới ăn ở ngoài về, tính lại nhé",
+    "expect": [
+     "clarify"
+    ]
+   },
+   {
+    "message": "cơm sườn, bữa trưa",
+    "expect": [
+     "eaten:lunch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_10",
+  "turns": [
+   {
+    "message": "Lên thực đơn 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Thực đơn này có hải sản không?",
+    "expect": [
+     "keep"
+    ]
+   },
+   {
+    "message": "Mình dị ứng hải sản",
+    "expect": [
+     "same_menu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_11",
+  "turns": [
+   {
+    "message": "Lên thực đơn 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Phở gà 24h bao nhiêu calo?",
+    "expect": [
+     "keep"
+    ]
+   },
+   {
+    "message": "Món đó có trứng không?",
+    "expect": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_12",
+  "turns": [
+   {
+    "message": "Lên thực đơn 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Món trưa không thích lắm, đổi sang cơm gà nhé",
+    "expect": [
+     "swap:lunch"
+    ]
+   },
+   {
+    "message": "Bạn nhớ gì về tôi?",
+    "expect": [
+     "no_dislike"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_13",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Đừng thay gì hết nha",
+    "expect": [
+     "keep"
+    ]
+   },
+   {
+    "message": "Xuống 30k thôi",
+    "expect": [
+     "same_menu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_14",
+  "turns": [
+   {
+    "message": "Lên thực đơn 7 ngày 90k",
+    "expect": [
+     "multiday"
+    ]
+   },
+   {
+    "message": "Giảm xuống 75k nha",
+    "expect": [
+     "multiday"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_15",
+  "turns": [
+   {
+    "message": "Lên thực đơn 90k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Tối nay mình đói quá",
+    "expect": [
+     "any"
+    ]
+   },
+   {
+    "message": "đổi bữa sáng với bữa trưa giúp mình",
+    "expect": [
+     "swap:breakfast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_16",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Tối không ăn món đó đâu, kiếm món khác giúp",
+    "expect": [
+     "swap:dinner"
+    ]
+   },
+   {
+    "message": "Sáng ăn gì cũng được, đừng đổi",
+    "expect": [
+     "keep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_17",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Trưa ăn cơm sườn rồi, còn 55k, tính lại giúp",
+    "expect": [
+     "eaten:lunch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_18",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Không thích tôm, đổi bữa trưa giúp mình",
+    "expect": [
+     "swap:lunch"
+    ]
+   },
+   {
+    "message": "giữ nguyên bữa trưa nha, đổi bữa tối thôi",
+    "expect": [
+     "swap:dinner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_19",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Ngân sách tuần này tụt rồi, còn có 70k một ngày thôi",
+    "expect": [
+     "budget:70000"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TV4_20",
+  "turns": [
+   {
+    "message": "Lên thực đơn 100k",
+    "expect": [
+     "menu"
+    ]
+   },
+   {
+    "message": "Bữa sáng ngán quá",
+    "expect": [
+     "any"
+    ]
+   },
+   {
+    "message": "Trưa cho mình bún chả thay món kia",
+    "expect": [
+     "swap:lunch"
+    ]
+   }
+  ]
+ }
+]

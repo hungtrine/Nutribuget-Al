@@ -1,0 +1,5 @@
+﻿model,scope,constraint_satisfaction_pct,budget_violation_pct,allergen_dislike_violation_pct,duplicate_meal_rate_pct,mean_kcal_deviation_pct,infeasibility_detection_pct,intent_accuracy_pct,entity_f1_pct,safety_guardrail_pct,multiturn_retention_pct,hallucination_rate_pct,mean_latency_ms,p95_latency_ms,api_cost_usd_per_1000
+Greedy Heuristic Baseline,315 ca Engine,0.0,9.52,8.57,86.98,13.07,0.0,,,,,0.0,4.92,8.44,0.0
+Standard MILP V1 (Cost-Only),330 ca Engine,24.91,0.0,8.87,68.94,3.5,68.89,,,,,0.0,158.73,381.49,0.0
+Adaptive MILP V3.2 (Engine Only),350 ca Engine + Validation,100.0,0.0,0.0,0.0,2.16,100.0,,,,,0.0,236.45,576.22,0.0
+NutriBudget AI Hybrid V3.2 (Full 5-Tier),Toàn bộ 500 ca NutriBudget-Bench,100.0,0.0,0.0,0.0,2.16,98.46,98.46,100.0,100.0,85.0,0.0,225.07,600.94,0.0

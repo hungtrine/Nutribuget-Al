@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriBudget AI — Tối ưu thực đơn &amp; chi phí</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <!-- MÀN HÌNH ĐĂNG NHẬP / ĐĂNG KÝ -->
+  <section id="login-screen" class="login-stage">
+    <div class="login-card block-1d">
+      <div class="login-brand-row">
+        <div class="logo-slot">
+          <img src="logo.png" alt="Logo NutriBudget AI" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+          <span class="logo-fallback" style="display:none;">NB</span>
+        </div>
+        <span class="badge-1d">NUTRIBUDGET AI</span>
+      </div>
+
+      <h1 id="auth-heading">Đăng nhập hệ thống</h1>
+      <p class="project-tagline">Đề xuất thực đơn cá nhân hóa theo ngân sách, dinh dưỡng và khẩu vị.</p>
+
+      <div id="auth-notice" class="auth-notice hidden" role="status"></div>
+
+      <form id="login-form" novalidate>
+        <div class="field-1d">
+          <label for="login-identifier">Tên người dùng hoặc Gmail</label>
+          <input id="login-identifier" type="text" placeholder="Nhập Gmail hoặc tên tài khoản đã đăng ký" autocomplete="username" required />
+        </div>
+        <div class="field-1d">
+          <label for="login-password">Mật khẩu</label>
+          <div class="pw-field-wrap">
+            <input id="login-password" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required />
+            <button type="button" class="toggle-pw-btn" data-target="login-password" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button>
+          </div>
+        </div>
+        <div class="auth-meta-row">
+          <label class="remember-check">
+            <input id="remember-account" type="checkbox" checked />
+            <span>Ghi nhớ tài khoản</span>
+          </label>
+          <div class="auth-links-row">
+            <button type="button" id="open-register-btn" class="link-btn">Đăng ký</button>
+            <button type="button" id="open-forgot-btn" class="link-btn">Quên mật khẩu?</button>
+          </div>
+        </div>
+        <button type="submit" class="btn-1d btn-primary">ĐĂNG NHẬP VÀO HỆ THỐNG</button>
+
+        <div class="social-divider"><span>hoặc</span></div>
+        <button type="button" id="google-auth-btn" class="btn-1d btn-google">
+          <svg class="gg-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.76-2.4 3.6v3.05h3.88c2.27-2.09 3.54-5.17 3.54-8.89z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.26v3.14C3.23 21.3 7.28 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.26A11.97 11.97 0 0 0 0 12c0 1.94.46 3.77 1.26 5.38l4.02-3.14z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.28 0 3.23 2.7 1.26 6.62l4.02 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+          </svg>
+          <span>Đăng ký &amp; tiếp tục với Google</span>
+        </button>
+        <button type="button" id="guest-mode-btn" class="btn-1d btn-guest-link">Trải nghiệm nhanh (không cần đăng ký)</button>
+      </form>
+
+      <form id="register-form" class="hidden" novalidate>
+        <div class="field-1d">
+          <label for="reg-username">Tên người dùng</label>
+          <input id="reg-username" type="text" placeholder="Ví dụ: Minh Anh" required />
+        </div>
+        <div class="field-1d">
+          <label for="reg-gmail">Gmail</label>
+          <input id="reg-gmail" type="email" placeholder="tenban@gmail.com" required />
+        </div>
+        <div class="field-1d">
+          <label for="reg-password">Mật khẩu (tối thiểu 6 ký tự)</label>
+          <div class="pw-field-wrap">
+            <input id="reg-password" type="password" minlength="6" placeholder="Tạo mật khẩu tối thiểu 6 ký tự" required />
+            <button type="button" class="toggle-pw-btn" data-target="reg-password" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button>
+          </div>
+        </div>
+        <button type="submit" class="btn-1d btn-primary">ĐĂNG KÝ TÀI KHOẢN</button>
+        <div class="back-login-wrap">
+          <button type="button" id="back-from-reg-btn" class="link-btn">← Quay lại đăng nhập</button>
+        </div>
+      </form>
+
+      <form id="forgot-form" class="hidden" novalidate>
+        <div class="field-1d">
+          <label for="forgot-gmail">Gmail đã đăng ký</label>
+          <input id="forgot-gmail" type="email" placeholder="Nhập Gmail của bạn" required />
+        </div>
+        <button type="submit" class="btn-1d btn-primary">GỬI YÊU CẦU KHÔI PHỤC</button>
+        <div class="back-login-wrap">
+          <button type="button" id="back-to-login-btn" class="link-btn">← Quay lại đăng nhập</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- KHÔNG GIAN LÀM VIỆC CHÍNH -->
+  <div id="chat-screen" class="hidden">
+    <header class="topbar-1d block-1d">
+      <div class="brand-left">
+        <button id="mobile-nav-btn" type="button" class="btn-1d btn-3line" title="Mở/đóng ngăn thực đơn" aria-expanded="false">
+          <span class="hamburger-icon">☰</span>
+        </button>
+        <div class="logo-slot sm">
+          <img src="logo.png" alt="Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+          <span class="logo-fallback" style="display:none;">NB</span>
+        </div>
+        <span class="brand-name">NutriBudget AI</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button type="button" class="nav-pill active" data-tab="chatbot">Chatbot</button>
+        <button type="button" class="nav-pill" data-tab="dashboard">Dashboard</button>
+        <button type="button" class="nav-pill" data-tab="diary">Nhật ký &amp; Yêu thích</button>
+        <button type="button" class="nav-pill" data-tab="catalog">Tra cứu món</button>
+        <button type="button" class="nav-pill" data-tab="profile">Hồ sơ &amp; Khẩu vị</button>
+      </nav>
+
+      <div class="topbar-right">
+        <button type="button" id="api-status-btn" class="api-status-pill" title="Bấm để kiểm tra kết nối FastAPI Backend">
+          <span class="status-dot"></span>
+          <span id="api-status-text">Demo V3</span>
+        </button>
+        <button type="button" id="user-badge" class="user-pill" title="Mở hồ sơ">Tài khoản</button>
+        <button id="logout-btn" type="button" class="btn-1d btn-logout">Đăng xuất</button>
+      </div>
+    </header>
+
+    <div id="workspace-grid" class="workspace-grid sidebar-collapsed">
+      <!-- NGĂN THỰC ĐƠN & TỐI ƯU BÊN TRÁI -->
+      <aside id="menu-drawer-sidebar" class="menu-drawer-sidebar block-3d collapsed" aria-label="Thực đơn cá nhân hóa">
+        <div class="sidebar-top-head">
+          <span class="sidebar-heading-label">🍽️ Thực đơn &amp; Tối ưu</span>
+          <div class="sidebar-head-actions">
+            <span id="active-menu-status-badge" class="status-pill-soft">Ăn uống cân bằng</span>
+            <button type="button" id="expand-menu-btn" class="btn-expand-menu" title="Phóng to hoặc thu gọn ngăn thực đơn">⤢</button>
+          </div>
+        </div>
+
+        <div id="special-situation-alert" class="alert-special hidden" role="status"></div>
+
+        <div class="drawer-controls-compact">
+          <div>
+            <label for="craving-dish-input" class="mini-caption">"Hôm nay tôi thèm" / Món muốn ăn</label>
+            <input id="craving-dish-input" type="text" list="dish-suggestions-list" placeholder="VD: Phở gà, Xôi gà, Bún riêu cua..." />
+            <datalist id="dish-suggestions-list"></datalist>
+          </div>
+
+          <div class="two-col-mini">
+            <div>
+              <label for="quick-budget-input" class="mini-caption">Ngân sách ngày (đ)</label>
+              <input id="quick-budget-input" class="comma-num-input" type="text" inputmode="numeric" autocomplete="off" value="80,000" />
+            </div>
+            <div>
+              <label for="quick-kcal-input" class="mini-caption">Mục tiêu (kcal)</label>
+              <input id="quick-kcal-input" class="comma-num-input" type="text" inputmode="numeric" autocomplete="off" value="2,050" />
+            </div>
+          </div>
+
+          <div class="priority-mini-row">
+            <button type="button" class="priority-chip" data-priority="max_saving">Tiết kiệm tối đa</button>
+            <button type="button" class="priority-chip" data-priority="taste_first">Ưu tiên khẩu vị</button>
+            <button type="button" class="priority-chip active" data-priority="balanced">Ăn uống cân bằng</button>
+            <button type="button" class="priority-chip" data-priority="diverse">Ăn uống đa dạng</button>
+          </div>
+
+          <div class="drawer-action-row">
+            <button type="button" id="generate-menu-now-btn" class="btn-3d btn-secondary-sm full-width">Tối ưu thực đơn</button>
+            <button type="button" id="reoptimize-after-eaten-btn" class="btn-3d btn-ghost full-width">Tối ưu lại bữa còn lại</button>
+          </div>
+
+          <div class="drawer-action-row">
+            <button type="button" id="compare-plans-btn" class="btn-3d btn-ghost full-width">So sánh phương án</button>
+            <button type="button" id="save-favorite-menu-btn" class="btn-3d btn-ghost full-width">Lưu thực đơn ★</button>
+          </div>
+        </div>
+
+        <div id="shared-menu-container"></div>
+
+        <div id="plan-comparison-section" class="comparison-box hidden">
+          <div class="sidebar-top-head">
+            <strong>So sánh 4 phương án</strong>
+            <button type="button" id="close-comparison-btn" class="link-btn">Đóng</button>
+          </div>
+          <div id="plan-comparison-grid" class="comparison-list"></div>
+        </div>
+
+        <div class="side-panel-footer">
+          <span class="mini-caption">Lịch sử trò chuyện</span>
+          <button type="button" id="new-chat-btn" class="btn-3d btn-ghost full-width">+ Cuộc trò chuyện mới</button>
+          <div id="chat-sessions-list" class="sessions-list"></div>
+        </div>
+      </aside>
+
+      <!-- KHU VỰC NỘI DUNG CHÍNH -->
+      <main class="workspace-main-col">
+        <!-- TAB 1: CHATBOT -->
+        <section id="tab-chatbot" class="workspace-view chat-shell">
+          <div class="chat-hero block-1d">
+            <h2 id="hero-title-text">Hôm nay bạn muốn ăn gì?</h2>
+            <p class="muted-note">Hỏi dinh dưỡng, chi phí, "Hôm nay tôi thèm...", thay thế món hoặc tối ưu lại thực đơn. Bấm <strong>☰</strong> để mở ngăn thực đơn chi tiết.</p>
+            <div class="quick-prompts-row">
+              <button type="button" class="quick-prompt-chip" data-prompt="Tối ưu thực đơn hôm nay theo ngân sách">Tối ưu thực đơn</button>
+              <button type="button" class="quick-prompt-chip" data-prompt="Hôm nay tôi thèm phở gà">Hôm nay tôi thèm...</button>
+              <button type="button" class="quick-prompt-chip" data-prompt="Thay thế món ăn bữa tối">Thay thế món ăn</button>
+              <button type="button" class="quick-prompt-chip" data-prompt="Tối ưu lại thực đơn bữa còn lại">Tối ưu lại thực đơn</button>
+            </div>
+          </div>
+
+          <div class="chat-stream-spacer">
+            <div id="messages-list" class="messages-list"></div>
+            <div id="thinking-indicator" class="thinking-bubble hidden" aria-live="polite">
+              <span class="thinking-dots" aria-hidden="true">
+                <span class="thinking-dot"></span>
+                <span class="thinking-dot"></span>
+                <span class="thinking-dot"></span>
+              </span>
+              <span id="thinking-label">AI đang phân tích thực đơn...</span>
+            </div>
+          </div>
+
+          <div class="composer-wrap">
+            <div id="dish-autocomplete-box" class="autocomplete-box hidden"></div>
+            <div id="plus-menu" class="plus-menu hidden">
+              <button type="button" id="pick-image-btn" class="plus-menu-item">
+                <span>🖼️ Chọn hình ảnh</span>
+                <span class="demo-tag-xs">Demo</span>
+              </button>
+              <button type="button" id="pick-file-btn" class="plus-menu-item">
+                <span>📄 Chọn tệp</span>
+                <span class="demo-tag-xs">Demo</span>
+              </button>
+            </div>
+            <input id="image-picker" type="file" accept="image/*" multiple hidden />
+            <input id="file-picker" type="file" multiple hidden />
+            <div id="attachments-preview" class="attachments-preview hidden"></div>
+
+            <form id="chat-form" class="composer-card block-1d">
+              <div class="composer-row">
+                <button type="button" id="plus-btn" class="btn-1d btn-plus" title="Đính kèm tệp">+</button>
+                <textarea id="prompt-input" rows="1" placeholder="Nhập câu hỏi hoặc tên món ăn (VD: tối ưu thực đơn, còn dư bao nhiêu tiền, phở bò)..."></textarea>
+                <button type="button" id="clear-btn" class="btn-1d btn-ghost">Xóa chat</button>
+                <button type="submit" class="btn-1d btn-send" aria-label="Gửi tin nhắn">↑</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- TAB 2: DASHBOARD -->
+        <section id="tab-dashboard" class="workspace-view feature-view hidden">
+          <div class="panel-card block-1d">
+            <div class="panel-head-row">
+              <h3>Dashboard cá nhân</h3>
+              <div class="dash-period-group">
+                <button type="button" class="priority-chip active dash-period-btn" data-period="day">Hôm nay</button>
+                <button type="button" class="priority-chip dash-period-btn" data-period="week">7 ngày</button>
+                <button type="button" class="priority-chip dash-period-btn" data-period="month">30 ngày</button>
+              </div>
+            </div>
+            <div id="dash-kpis" class="kpi-grid"></div>
+            <div id="dash-macros" class="macro-bar-wrap"></div>
+            <div id="dash-trends" class="muted-note"></div>
+          </div>
+        </section>
+
+        <!-- TAB 3: NHẬT KÝ & YÊU THÍCH -->
+        <section id="tab-diary" class="workspace-view feature-view hidden">
+          <div class="panel-card block-1d">
+            <h3>Ghi nhận món đã ăn</h3>
+            <form id="diary-form" class="form-grid-3">
+              <div>
+                <label for="diary-dish-name" class="mini-caption">Tên món ăn (gõ để tự điền giá &amp; calo)</label>
+                <input id="diary-dish-name" type="text" list="dish-suggestions-list" placeholder="VD: Phở gà bình dân" required />
+              </div>
+              <div>
+                <label for="diary-time" class="mini-caption">Thời điểm ăn</label>
+                <input id="diary-time" type="datetime-local" required />
+              </div>
+              <div>
+                <label for="diary-servings" class="mini-caption">Số khẩu phần</label>
+                <input id="diary-servings" type="number" min="0.5" step="0.5" value="1" required />
+              </div>
+              <div>
+                <label for="diary-cost" class="mini-caption">Chi phí / khẩu phần (đ)</label>
+                <input id="diary-cost" type="number" min="0" step="1" placeholder="VD: 25000" required />
+              </div>
+              <div>
+                <label for="diary-kcal" class="mini-caption">Năng lượng / khẩu phần (kcal)</label>
+                <input id="diary-kcal" type="number" min="0" step="any" placeholder="VD: 350" required />
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="submit" class="btn-3d btn-secondary-sm full-width">Lưu vào nhật ký</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel-card block-1d">
+            <h3>Lịch sử ăn uống</h3>
+            <div id="diary-list" class="list-stack"></div>
+          </div>
+
+          <div class="panel-card block-1d">
+            <h3>Lịch sử thực đơn &amp; Thực đơn yêu thích</h3>
+            <div id="menu-history-list" class="list-stack"></div>
+          </div>
+        </section>
+
+        <!-- TAB 4: TRA CỨU MÓN ĂN (8 NHÓM V3) -->
+        <section id="tab-catalog" class="workspace-view feature-view hidden">
+          <div class="panel-card block-1d">
+            <div class="catalog-meta-row">
+              <h3>Tra cứu cơ sở dữ liệu món ăn (Tập V3)</h3>
+              <span id="catalog-count" class="status-pill-soft">177 món ăn</span>
+            </div>
+            <div class="filter-bar">
+              <input id="cat-search" type="text" placeholder="Tìm món hoặc nguyên liệu..." />
+              <select id="cat-category">
+                <option value="">Tất cả 8 nhóm món (V3)</option>
+                <option value="Cơm / Xôi / Cháo">Cơm / Xôi / Cháo</option>
+                <option value="Món mặn / Đạm">Món mặn / Đạm</option>
+                <option value="Bún / Phở / Mì">Bún / Phở / Mì</option>
+                <option value="Bánh & Ăn sáng">Bánh &amp; Ăn sáng</option>
+                <option value="Canh / Súp">Canh / Súp</option>
+                <option value="Món xào">Món xào</option>
+                <option value="Sữa & Chế phẩm">Sữa &amp; Chế phẩm</option>
+                <option value="Trái cây">Trái cây</option>
+              </select>
+              <select id="cat-meal-slot">
+                <option value="">Mọi khung bữa</option>
+                <option value="Bữa sáng">Bữa sáng</option>
+                <option value="Bữa trưa">Bữa trưa</option>
+                <option value="Bữa tối">Bữa tối</option>
+                <option value="Bữa phụ">Bữa phụ</option>
+              </select>
+              <input id="cat-max-price" type="number" min="0" step="1" placeholder="Giá tối đa (đ)" />
+              <input id="cat-max-kcal" type="number" min="0" step="1" placeholder="Calo tối đa (kcal)" />
+              <select id="cat-spicy">
+                <option value="">Mọi độ cay</option>
+                <option value="0">Không cay (0)</option>
+                <option value="1">Cay nhẹ (1)</option>
+                <option value="2">Cay vừa (2)</option>
+              </select>
+            </div>
+            <div id="catalog-grid" class="dish-grid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 5: HỒ SƠ & KHẨU VỊ + CẤU HÌNH API -->
+        <section id="tab-profile" class="workspace-view feature-view hidden">
+          <div class="panel-card block-1d">
+            <div class="panel-head-row">
+              <h3>Thiết lập hồ sơ dinh dưỡng &amp; khẩu vị</h3>
+              <button type="button" id="apply-ref-kcal-btn" class="btn-3d btn-ghost">Áp dụng Kcal tham chiếu (V3)</button>
+            </div>
+            <div class="notice-banner">
+              <strong>Phạm vi mô hình MILP Backend:</strong> Hồ sơ tham chiếu chuẩn cho độ tuổi <strong>18–29</strong> (Nam/Nữ, 3 mức vận động). Các ràng buộc <em>Dị ứng, Nguyên liệu loại trừ, Độ cay, Chế độ ăn &amp; Chống lặp món hôm qua</em> được đồng bộ truyền xuống Backend MILP khi kết nối FastAPI. Giá khẩu phần là giá ước tính từ nguyên liệu siêu thị TP.HCM (05/12/2026).
+            </div>
+            <form id="profile-form" class="form-grid-3">
+              <div><label for="pf-age" class="mini-caption">Tuổi</label><input id="pf-age" type="number" min="10" max="100" /></div>
+              <div>
+                <label for="pf-gender" class="mini-caption">Giới tính</label>
+                <select id="pf-gender">
+                  <option value="Nam">Nam</option>
+                  <option value="Nữ">Nữ</option>
+                </select>
+              </div>
+              <div><label for="pf-weight" class="mini-caption">Cân nặng (kg)</label><input id="pf-weight" type="number" min="25" max="200" step="0.5" /></div>
+              <div><label for="pf-height" class="mini-caption">Chiều cao (cm)</label><input id="pf-height" type="number" min="100" max="220" /></div>
+              <div>
+                <label for="pf-activity" class="mini-caption">Mức độ vận động</label>
+                <select id="pf-activity">
+                  <option value="Ít vận động">Ít vận động (Nhẹ)</option>
+                  <option value="Vận động vừa">Vận động vừa</option>
+                  <option value="Vận động cao">Vận động cao (Nặng)</option>
+                </select>
+              </div>
+              <div>
+                <label for="pf-goal" class="mini-caption">Mục tiêu cân nặng</label>
+                <select id="pf-goal">
+                  <option value="maintain">Duy trì cân nặng</option>
+                  <option value="lose">Giảm cân</option>
+                  <option value="gain">Tăng cân</option>
+                </select>
+              </div>
+              <div><label for="pf-kcal" class="mini-caption">Năng lượng mục tiêu (kcal)</label><input id="pf-kcal" type="number" min="1200" max="5000" step="1" /></div>
+              <div><label for="pf-budget" class="mini-caption">Ngân sách mỗi ngày (đ)</label><input id="pf-budget" type="number" min="1000" step="1000" /></div>
+              <div><label for="pf-allergies" class="mini-caption">Dị ứng thực phẩm</label><input id="pf-allergies" type="text" placeholder="VD: hải sản, đậu nành, sữa, trứng" /></div>
+              <div><label for="pf-dislikes" class="mini-caption">Món &amp; nguyên liệu không thích</label><input id="pf-dislikes" type="text" placeholder="VD: hành tây, nội tạng, mướp đắng" /></div>
+              <div><label for="pf-taste-quick" class="mini-caption">Khẩu vị ưu tiên</label><input id="pf-taste-quick" type="text" placeholder="VD: thanh đạm, đậm đà" /></div>
+              <div>
+                <label for="pf-spicy" class="mini-caption">Mức độ ăn cay tối đa</label>
+                <select id="pf-spicy">
+                  <option value="0">Không cay (0)</option>
+                  <option value="1">Cay nhẹ (1)</option>
+                  <option value="2">Cay vừa (2)</option>
+                </select>
+              </div>
+              <div>
+                <label for="pf-diet" class="mini-caption">Chế độ ăn đặc biệt</label>
+                <select id="pf-diet">
+                  <option value="Bình thường">Bình thường</option>
+                  <option value="Eat clean">Eat clean</option>
+                  <option value="Ít tinh bột">Ít tinh bột</option>
+                  <option value="Chay">Chay</option>
+                </select>
+              </div>
+              <div style="display:flex;flex-direction:column;justify-content:center;gap:6px;">
+                <label class="remember-check" style="font-size:12px;">
+                  <input id="pf-avoid-yesterday" type="checkbox" checked />
+                  <span>Tránh lặp món đã ăn hôm qua</span>
+                </label>
+                <label class="remember-check" style="font-size:12px;">
+                  <input id="pf-strict-allergen" type="checkbox" checked disabled />
+                  <span>Khi có khai dị ứng: luôn loại món chưa rõ dị nguyên</span>
+                </label>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="submit" class="btn-1d btn-primary">Lưu hồ sơ &amp; Tối ưu lại</button>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="button" id="delete-account-btn" class="btn-1d btn-ghost full-width" style="color:#b91c1c;border-color:#fca5a5;">Xóa tài khoản</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel-card block-1d">
+            <h3>Kết nối Backend FastAPI (MILP + HiGHS)</h3>
+            <p class="muted-note">Nhập địa chỉ máy chủ FastAPI (mặc định <code>http://127.0.0.1:8000</code>). Khi Backend sẵn sàng và đã bật CORS, hệ thống sẽ tự động gọi <code>POST /recommend</code> thay cho bộ giải cục bộ.</p>
+            <div class="form-grid-3">
+              <div>
+                <label for="api-base-url-input" class="mini-caption">Backend API Base URL</label>
+                <input id="api-base-url-input" type="url" value="http://127.0.0.1:8000" placeholder="http://127.0.0.1:8000" />
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="button" id="test-api-btn" class="btn-3d btn-secondary-sm full-width">Kiểm tra &amp; Kết nối FastAPI</button>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <span id="api-detail-note" class="muted-note">Đang chạy chế độ Demo Offline (177 món V3).</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL DÙNG CHUNG (THAY THẾ prompt() / confirm()) -->
+  <div id="app-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card block-1d">
+      <div class="modal-header">
+        <h3 id="modal-title">Thông báo</h3>
+        <button type="button" id="modal-close-btn" class="btn-icon-sm" aria-label="Đóng">×</button>
+      </div>
+      <div id="modal-body"></div>
+      <div id="modal-footer" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- TOAST THÔNG BÁO (THAY THẾ alert()) -->
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

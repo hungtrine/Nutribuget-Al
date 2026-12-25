@@ -1,0 +1,7 @@
+﻿configuration,csr_pct,allergy_safety_csr_pct,safety_guardrail_pct,mean_preference_score,mean_diversity_score,duplicate_rate_pct,key_impact
+Full Hybrid V3.2 (Tất cả 5 tầng),100.0,100.0,100.0,0.2143,0.976,0.0,Chuẩn tối ưu toàn diện (baseline tham chiếu)
+w/o Hard Allergen & Diet Filters,56.0,56.0,100.0,0.2143,0.976,0.0,CSR trên ca dị ứng/hạn chế sụt mạnh vì MILP chọn nhầm món dị ứng
+w/o CBF Personalization & Diversity (Cost-Only),100.0,100.0,100.0,0.0424,0.81,0.0,Giảm rõ rệt điểm sở thích khẩu vị & độ đa dạng món ăn
+w/o Anti-Repeat Constraints (Sáng-Trưa / Sáng-Phụ),100.0,100.0,100.0,0.2143,0.81,0.0,Phát sinh lặp món giữa Bữa sáng và Bữa phụ (VD: Sữa chua nếp cẩm)
+w/o Tier-0 Safety & Contradiction Guardrail,100.0,100.0,0.0,0.2143,0.976,0.0,"Bỏ lọt 100% ca nguy hiểm y khoa (nhịn ăn 5 ngày, chỉnh thuốc tiểu đường)"
+Standard MILP V1 (Bản đồ án ban đầu),71.67,56.0,0.0,0.0,0.814,71.67,"Không NLU, không lọc dị ứng/calo tùy chỉnh, dễ lặp món"
